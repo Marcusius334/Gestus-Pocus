@@ -81,7 +81,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 9
+  m_SortingOrder: 11
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2549817804971471136, guid: fae0f0f16de6c304fbe56740659a0ae0, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -108,9 +108,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CodexSpells
   explanationSheet: {fileID: 0}
   explanationFps: 12
-  signName: 
   explanationFrames: []
   loadedExplanationSheet: {fileID: 0}
+  SignName: 
   explanation: {fileID: 0}
   explaining: 0
 --- !u!61 &2262235277419675415

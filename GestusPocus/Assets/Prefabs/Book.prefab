@@ -274,7 +274,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: 10
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: ee36e3ca0f039a543b7f1940909411bf, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -357,6 +357,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 9194839485453369763}
     m_Modifications:
+    - target: {fileID: 1162676489857854832, guid: ac34162bd3617c544a6f1db6cfa170ae, type: 3}
+      propertyPath: m_SortingOrder
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 1753404954860255064, guid: ac34162bd3617c544a6f1db6cfa170ae, type: 3}
       propertyPath: m_Name
       value: Explanation

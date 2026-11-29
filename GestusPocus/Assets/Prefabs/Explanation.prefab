@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 5833488136784663991}
   - component: {fileID: 1162676489857854832}
   - component: {fileID: -8811231278866402752}
+  - component: {fileID: 1079072709017483592}
   m_Layer: 0
   m_Name: Explanation
   m_TagString: Untagged
@@ -80,10 +81,10 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 10
+  m_SortingOrder: 11
   m_MaskInteraction: 0
   m_Sprite: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 0.9019608}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -110,3 +111,27 @@ MonoBehaviour:
   signTextWidth: 5
   signTextGap: 0.3
   signTextColor: {r: 0.15, g: 0.08, b: 0.02, a: 1}
+--- !u!114 &1079072709017483592
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1753404954860255064}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9af1dd28b004b2eadc957de2a099aa7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteSheetAnimator
+  spriteSheet: {fileID: 0}
+  frames: []
+  lastLoadedSheet: {fileID: 0}
+  framesPerSecond: 12
+  playMode: 0
+  playOnStart: 1
+  useUnscaledTime: 0
+  tint: {r: 1, g: 1, b: 1, a: 0.9019608}
+  sortingOrder: 11
+  onFinished:
+    m_PersistentCalls:
+      m_Calls: []
