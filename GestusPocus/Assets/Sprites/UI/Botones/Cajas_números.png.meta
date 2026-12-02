@@ -1,0 +1,312 @@
+fileFormatVersion: 2
+guid: 8823b6f9cf2c1784b84c802bd73fdfe6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2930471701967912181
+    second: Botones octagonales de interfaz retro_0
+  - first:
+      213: 2155369814934334134
+    second: Botones octagonales de interfaz retro_1
+  - first:
+      213: -1737260396680429278
+    second: Botones octagonales de interfaz retro_2
+  - first:
+      213: 6245461903276987282
+    second: Botones octagonales de interfaz retro_3
+  - first:
+      213: -8351378467058518089
+    second: Botones octagonales de interfaz retro_4
+  - first:
+      213: -9123449605383047744
+    second: Botones octagonales de interfaz retro_5
+  - first:
+      213: 6471356083756897810
+    second: Botones octagonales de interfaz retro_6
+  - first:
+      213: 8331635849583019694
+    second: Botones octagonales de interfaz retro_7
+  - first:
+      213: 3314509024420385754
+    second: Botones octagonales de interfaz retro_8
+  - first:
+      213: 4959014469846836839
+    second: Botones octagonales de interfaz retro_9
+  - first:
+      213: 8299210552433199079
+    second: Botones octagonales de interfaz retro_10
+  - first:
+      213: -346755280506843025
+    second: Botones octagonales de interfaz retro_11
+  - first:
+      213: 8497863641768742458
+    second: Botones octagonales de interfaz retro_12
+  - first:
+      213: 7136632653120309011
+    second: Botones octagonales de interfaz retro_13
+  - first:
+      213: -847887683236019123
+    second: Botones octagonales de interfaz retro_14
+  - first:
+      213: 8721570602274798825
+    second: Botones octagonales de interfaz retro_15
+  - first:
+      213: 4667467151720685994
+    second: Botones octagonales de interfaz retro_16
+  - first:
+      213: -906086048357813552
+    second: Botones octagonales de interfaz retro_17
+  - first:
+      213: 6754342701335810069
+    second: Botones octagonales de interfaz retro_18
+  - first:
+      213: 103598130013903106
+    second: Botones octagonales de interfaz retro_19
+  - first:
+      213: 218018627024776367
+    second: Botones octagonales de interfaz retro_20
+  - first:
+      213: -1506812851419891246
+    second: Botones octagonales de interfaz retro_21
+  - first:
+      213: 8112271785745175166
+    second: Botones octagonales de interfaz retro_22
+  - first:
+      213: -3607681586681573418
+    second: Botones octagonales de interfaz retro_23
+  - first:
+      213: -7327297089543939212
+    second: Botones octagonales de interfaz retro_24
+  - first:
+      213: -4603815599748334434
+    second: Botones octagonales de interfaz retro_25
+  - first:
+      213: 979709737173697919
+    second: Botones octagonales de interfaz retro_26
+  - first:
+      213: 7585877805136220568
+    second: Botones octagonales de interfaz retro_27
+  - first:
+      213: 547522424742747454
+    second: Botones octagonales de interfaz retro_28
+  - first:
+      213: -1208306512555232738
+    second: Botones octagonales de interfaz retro_29
+  - first:
+      213: 4812226061259107668
+    second: Botones octagonales de interfaz retro_30
+  - first:
+      213: 897334023385663846
+    second: Botones octagonales de interfaz retro_31
+  - first:
+      213: 4501352226545922771
+    second: Botones octagonales de interfaz retro_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cajas_Normal
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 542
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b1722b2cc5940441ac86043a259c6e4
+      internalID: -784618679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cajas_Hover
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 1
+        width: 542
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d3ce0ff61d9c494e94ea0f9fc43a0e3
+      internalID: -1821600801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cajas_Presses
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 1
+        width: 542
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 217c853b0953b6a488ba56c195ceba38
+      internalID: 394874667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cajas_Disable
+      rect:
+        serializedVersion: 2
+        x: 1626
+        y: 1
+        width: 542
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0e49590092c0d94d9a645489f645c4b
+      internalID: 533455195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a28eb9e3602278d49ab716c578cdfdb9
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":542.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Cajas_Disable: 533455195
+      Cajas_Hover: -1821600801
+      Cajas_Normal: -784618679
+      Cajas_Presses: 394874667
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
