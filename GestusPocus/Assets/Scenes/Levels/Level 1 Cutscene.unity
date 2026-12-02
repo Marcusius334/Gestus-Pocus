@@ -319,7 +319,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0, b: 0, a: 1}
+  m_Color: {r: 0.12912063, g: 0.13876507, b: 0.3509434, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -688,10 +688,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "El hechizo del mago malo rob\xF3 todo tipo de magia hablada, pero hay un tipo de magia, la m\xE1s antigua que existe, de la que casi no se sabe nada y que era inmune al hechizo.\n\nLa magia de signos.\n\nEl mago, sabiendo esto, transform\xF3 al \xFAnico capaz de realizarla en un b\xFAho incapaz de hacer signos, y con esto se retir\xF3 a su torre a disfrutar de su magia.\n\nLo que no sab\xEDa, es que el mago que transform\xF3 en b\xFAho ten\xEDa un aprendiz de la magia de signos.\n\nAs\xED que el aprendiz, con la ayuda de su maestro tranformado en b\xFAho, reccorrer\xE1 los reinos para aprender la magia de signos, derrotar al mago malvado y restaurar la magia y la paz en el mundo. "
+  m_text: "\nEl hechizo del mago malo rob\xF3 todo tipo de magia hablada, pero hay un tipo de magia, la m\xE1s antigua que existe, de la que casi no se sabe nada y que era inmune al hechizo.\n\nLa magia de signos.\n\nEl mago, sabiendo esto, transform\xF3 al \xFAnico capaz de realizarla en un b\xFAho incapaz de hacer signos, y con esto se retir\xF3 a su torre a disfrutar de su magia.\n\nLo que no sab\xEDa, es que el mago que transform\xF3 en b\xFAho ten\xEDa un aprendiz de la magia de signos.\n\nAs\xED que el aprendiz, con la ayuda de su maestro tranformado en b\xFAho, reccorrer\xE1 los reinos para aprender la magia de signos, derrotar al mago malvado y restaurar la magia y la paz en el mundo. "
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: fabe2a7116793de40b7f89b37b7aae10, type: 2}
+  m_sharedMaterial: {fileID: 877151048195528968, guid: fabe2a7116793de40b7f89b37b7aae10, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -722,7 +722,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 1
+  m_HorizontalAlignment: 2
   m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -1175,7 +1175,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &311266830
 RectTransform:
   m_ObjectHideFlags: 0
@@ -2737,7 +2737,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 6e7c6bb2ed39bcd4a8a4e6e7dfb85df1, type: 3}
+  m_Sprite: {fileID: 7804954529457951327, guid: 7267abbb3782fb1419a6a45f3298a9f3, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -3412,10 +3412,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Pocusandia es un lugar donde reina la magia de muchos tipos diferentes, hay tantos tipos de magia, que no hay libros suficientes para recopilarlos.\n\nEs un mundo maravilloso, lleno de magia y armon\xEDa."
+  m_text: "\nPocusandia es un lugar donde reina la magia de muchos tipos diferentes, hay tantos tipos de magia, que no hay libros suficientes para recopilarlos.\n\nEs un mundo maravilloso, lleno de magia y armon\xEDa."
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: fabe2a7116793de40b7f89b37b7aae10, type: 2}
+  m_sharedMaterial: {fileID: 877151048195528968, guid: fabe2a7116793de40b7f89b37b7aae10, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -3446,7 +3446,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 1
+  m_HorizontalAlignment: 2
   m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -5080,7 +5080,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: d37ad0fac3a66c948828423bca70edc7, type: 3}
+  m_Sprite: {fileID: -8026724002495153152, guid: c9b5c41ba04d66d499fbc5b915fb6604, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -5155,7 +5155,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 171fd77c5d712824ebacef9951173e8e, type: 3}
+  m_Sprite: {fileID: -1679578378556635980, guid: 445bc20c1c267e545bdaa48953a17927, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -5570,10 +5570,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "En una torre alejada de todos los reinos, vive un mago cuya magia es extremadamente ordinaria, tanto que se ha alejado de la sociedad solo para no tener que ver tanta magia maravillosa.\n\nDespu\xE9s de unos a\xF1os reclu\xEDdo en su torre, volvi\xF3 al mundo para lanzar un hechizo que lo cambi\xF3 todo, rob\xF3 toda la magia del mundo para s\xED, de tal forma que nadie m\xE1s aparte de \xE9l podr\xEDa hacer magia nunca m\xE1s. "
+  m_text: "\nEn una torre alejada de todos los reinos, vive un mago cuya magia es extremadamente ordinaria, tanto que se ha alejado de la sociedad solo para no tener que ver tanta magia maravillosa.\n\nDespu\xE9s de unos a\xF1os reclu\xEDdo en su torre, volvi\xF3 al mundo para lanzar un hechizo que lo cambi\xF3 todo, rob\xF3 toda la magia del mundo para s\xED, de tal forma que nadie m\xE1s aparte de \xE9l podr\xEDa hacer magia nunca m\xE1s. "
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: fabe2a7116793de40b7f89b37b7aae10, type: 2}
+  m_sharedMaterial: {fileID: 877151048195528968, guid: fabe2a7116793de40b7f89b37b7aae10, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -5604,7 +5604,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 1
+  m_HorizontalAlignment: 2
   m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
