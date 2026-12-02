@@ -274,7 +274,7 @@ public class PlayerMovement : MonoBehaviour
         float duration2 = 2f;
         float elapsedTime = 0f;
 
-        while (elapsedTime < duration2)
+        while (elapsedTime < duration)
         {
             float t = elapsedTime / duration2;
 
@@ -289,12 +289,12 @@ public class PlayerMovement : MonoBehaviour
         }
         
         elapsedTime = 0f;
-        while (elapsedTime < duration)
+        while (elapsedTime < duration2)
         {
-            float t = elapsedTime / duration;
+            float t = elapsedTime / duration2;
 
             transform.position = new Vector3(
-                Mathf.Lerp(transform.position.x, endPosition.x, t),
+                Mathf.Lerp(startPosition.x, endPosition.x, t),
                 endPosition.y,
                 transform.position.z
             );
