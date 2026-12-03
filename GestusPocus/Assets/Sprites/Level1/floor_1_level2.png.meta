@@ -1,0 +1,2147 @@
+fileFormatVersion: 2
+guid: 562fb76b3558c3a44b6738c7c999d671
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9189895036576022450
+    second: floor_1_level2_0
+  - first:
+      213: 3689177832009299191
+    second: floor_1_level2_1
+  - first:
+      213: -1645389145729209284
+    second: floor_1_level2_2
+  - first:
+      213: 4578890245103715527
+    second: floor_1_level2_3
+  - first:
+      213: 5152954162406122447
+    second: floor_1_level2_4
+  - first:
+      213: -6685752585906173361
+    second: floor_1_level2_5
+  - first:
+      213: -6492857048425911070
+    second: floor_1_level2_6
+  - first:
+      213: 4474401111801167355
+    second: floor_1_level2_7
+  - first:
+      213: 5316410380432278395
+    second: floor_1_level2_8
+  - first:
+      213: -1484013183332249322
+    second: floor_1_level2_9
+  - first:
+      213: -1388071663159993908
+    second: floor_1_level2_10
+  - first:
+      213: 6617406096776320139
+    second: floor_1_level2_11
+  - first:
+      213: -6170144812265795278
+    second: floor_1_level2_12
+  - first:
+      213: -50416073792930116
+    second: floor_1_level2_13
+  - first:
+      213: 8521708946641238207
+    second: floor_1_level2_14
+  - first:
+      213: -8851104167646329304
+    second: floor_1_level2_15
+  - first:
+      213: -1053109960474054620
+    second: floor_1_level2_16
+  - first:
+      213: -2980703394675464970
+    second: floor_1_level2_17
+  - first:
+      213: -6215536430254626126
+    second: floor_1_level2_18
+  - first:
+      213: 2741599730422437846
+    second: floor_1_level2_19
+  - first:
+      213: -3287878782223389251
+    second: floor_1_level2_20
+  - first:
+      213: -2727564796200680890
+    second: floor_1_level2_21
+  - first:
+      213: -2896064614499631267
+    second: floor_1_level2_22
+  - first:
+      213: 301436537736634230
+    second: floor_1_level2_23
+  - first:
+      213: -952138577493677770
+    second: floor_1_level2_24
+  - first:
+      213: 5407248163433490353
+    second: floor_1_level2_25
+  - first:
+      213: -3104319692676612629
+    second: floor_1_level2_26
+  - first:
+      213: -7129212075956677373
+    second: floor_1_level2_27
+  - first:
+      213: -1102600887084123662
+    second: floor_1_level2_28
+  - first:
+      213: 2529111392197429950
+    second: floor_1_level2_29
+  - first:
+      213: 175837103771943090
+    second: floor_1_level2_30
+  - first:
+      213: 7034864624675124141
+    second: floor_1_level2_31
+  - first:
+      213: -5267399769588302557
+    second: floor_1_level2_32
+  - first:
+      213: 6617569786005523370
+    second: floor_1_level2_33
+  - first:
+      213: 5793907658958093106
+    second: floor_1_level2_34
+  - first:
+      213: 8548225714840855499
+    second: floor_1_level2_35
+  - first:
+      213: -6624791601181152971
+    second: floor_1_level2_36
+  - first:
+      213: -3765491025781724173
+    second: floor_1_level2_37
+  - first:
+      213: -7789039019384069755
+    second: floor_1_level2_38
+  - first:
+      213: -7423792570370849436
+    second: floor_1_level2_39
+  - first:
+      213: 5626770182613874222
+    second: floor_1_level2_40
+  - first:
+      213: -435862992891815734
+    second: floor_1_level2_41
+  - first:
+      213: -6548341927517962530
+    second: floor_1_level2_42
+  - first:
+      213: -8659097377805168875
+    second: floor_1_level2_43
+  - first:
+      213: 7082394045722099466
+    second: floor_1_level2_44
+  - first:
+      213: 775875130934691374
+    second: floor_1_level2_45
+  - first:
+      213: -6296447407395806553
+    second: floor_1_level2_46
+  - first:
+      213: 9039555191983058542
+    second: floor_1_level2_47
+  - first:
+      213: -9177012000836136640
+    second: floor_1_level2_48
+  - first:
+      213: 7994943696073496760
+    second: floor_1_level2_49
+  - first:
+      213: -4264717902195483476
+    second: floor_1_level2_50
+  - first:
+      213: 5006904887968201531
+    second: floor_1_level2_51
+  - first:
+      213: 8317212576234092521
+    second: floor_1_level2_52
+  - first:
+      213: 8080749747111931344
+    second: floor_1_level2_53
+  - first:
+      213: 4206134246447446925
+    second: floor_1_level2_54
+  - first:
+      213: -2718214200809962998
+    second: floor_1_level2_55
+  - first:
+      213: -4827892832499211905
+    second: floor_1_level2_56
+  - first:
+      213: 8028462914250596560
+    second: floor_1_level2_57
+  - first:
+      213: 3809432481554144916
+    second: floor_1_level2_58
+  - first:
+      213: 5712533788724211767
+    second: floor_1_level2_59
+  - first:
+      213: 4199858822274040525
+    second: floor_1_level2_60
+  - first:
+      213: 1121360984272853872
+    second: floor_1_level2_61
+  - first:
+      213: -3370840706520103468
+    second: floor_1_level2_62
+  - first:
+      213: -544974321821231331
+    second: floor_1_level2_63
+  - first:
+      213: -8154295688141582274
+    second: floor_1_level2_64
+  - first:
+      213: -7035845948482531888
+    second: floor_1_level2_65
+  - first:
+      213: 177304424782865703
+    second: floor_1_level2_66
+  - first:
+      213: -7421955655929305568
+    second: floor_1_level2_67
+  - first:
+      213: 8555121264476200780
+    second: floor_1_level2_68
+  - first:
+      213: 5688805222585120127
+    second: floor_1_level2_69
+  - first:
+      213: 1932261927906551183
+    second: floor_1_level2_70
+  - first:
+      213: -8913410291615520028
+    second: floor_1_level2_71
+  - first:
+      213: 1469602756475111205
+    second: floor_1_level2_72
+  - first:
+      213: 8933884520593808718
+    second: floor_1_level2_73
+  - first:
+      213: -6248265118471675242
+    second: floor_1_level2_74
+  - first:
+      213: -2090718764273780279
+    second: floor_1_level2_75
+  - first:
+      213: 4909991139640017034
+    second: floor_1_level2_76
+  - first:
+      213: -5267148823065013011
+    second: floor_1_level2_77
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 217, z: 0, w: 260}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: floor_1_level2_0
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 618
+        width: 64
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bf3d3a78d0198f70800000000000000
+      internalID: 9189895036576022450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_1
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 646
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f4f82e21b7923330800000000000000
+      internalID: 3689177832009299191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_2
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 651
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3ce6832a476a29e0800000000000000
+      internalID: -1645389145729209284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_3
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 608
+        width: 57
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c488ecfa6c7b8f30800000000000000
+      internalID: 4578890245103715527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_4
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 610
+        width: 23
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc3661a5288f28740800000000000000
+      internalID: 5152954162406122447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_5
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 570
+        width: 166
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4ac9ec127f6733a0800000000000000
+      internalID: -6685752585906173361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_6
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 610
+        width: 164
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ecae234aecb4e5a0800000000000000
+      internalID: -6492857048425911070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_7
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 617
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfd7583da14481e30800000000000000
+      internalID: 4474401111801167355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_8
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 612
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b738dddc21fa7c940800000000000000
+      internalID: 5316410380432278395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_9
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 578
+        width: 152
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6111c755fd9b76be0800000000000000
+      internalID: -1484013183332249322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_10
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 618
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc9109a3d249cbce0800000000000000
+      internalID: -1388071663159993908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_11
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 602
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b845bd4d8cfb5db50800000000000000
+      internalID: 6617406096776320139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_12
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 540
+        width: 148
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2319d2cebfd3f5aa0800000000000000
+      internalID: -6170144812265795278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_13
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 628
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbe3a9619d2ec4ff0800000000000000
+      internalID: -50416073792930116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_14
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 626
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb8b1d31321334670800000000000000
+      internalID: 8521708946641238207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_15
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 538
+        width: 176
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 826067997af8a2580800000000000000
+      internalID: -8851104167646329304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_16
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 564
+        width: 164
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 420b480121a9261f0800000000000000
+      internalID: -1053109960474054620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_17
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 580
+        width: 108
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f461931e0a62a6d0800000000000000
+      internalID: -2980703394675464970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_18
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 632
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ba6c2a4c8afdb9a0800000000000000
+      internalID: -6215536430254626126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_19
+      rect:
+        serializedVersion: 2
+        x: 1601
+        y: 594
+        width: 57
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d7d220ed6e1c0620800000000000000
+      internalID: 2741599730422437846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_20
+      rect:
+        serializedVersion: 2
+        x: 1687
+        y: 570
+        width: 221
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbde701eaab1f52d0800000000000000
+      internalID: -3287878782223389251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_21
+      rect:
+        serializedVersion: 2
+        x: 1977
+        y: 538
+        width: 174
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6420994e44eb52ad0800000000000000
+      internalID: -2727564796200680890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_22
+      rect:
+        serializedVersion: 2
+        x: 1262
+        y: 562
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5fbb2eb39c1fc7d0800000000000000
+      internalID: -2896064614499631267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_23
+      rect:
+        serializedVersion: 2
+        x: 1727
+        y: 572
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67f9d1a1feaee2400800000000000000
+      internalID: 301436537736634230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_24
+      rect:
+        serializedVersion: 2
+        x: 1734
+        y: 574
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6392b87220359c2f0800000000000000
+      internalID: -952138577493677770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_25
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 562
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b726d94e876a0b40800000000000000
+      internalID: 5407248163433490353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_26
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 542
+        width: 39
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bedb2c8dfad3be4d0800000000000000
+      internalID: -3104319692676612629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 31
+        width: 2172
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3055d2c9363ff0d90800000000000000
+      internalID: -7129212075956677373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_28
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 112
+        width: 52
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f9f154c556c2b0f0800000000000000
+      internalID: -1102600887084123662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_29
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 98
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba42515965391320800000000000000
+      internalID: 2529111392197429950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_30
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 85
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b009ac0ae2b07200800000000000000
+      internalID: 175837103771943090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_31
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 97
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da3f8b49a1cd0a160800000000000000
+      internalID: 7034864624675124141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_32
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 47
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32df6b341df66e6b0800000000000000
+      internalID: -5267399769588302557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_33
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 55
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aab8733b8a456db50800000000000000
+      internalID: 6617569786005523370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_34
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 66
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23bbc918158186050800000000000000
+      internalID: 5793907658958093106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_35
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 120
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc3e2f84ff561a670800000000000000
+      internalID: 8548225714840855499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_36
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 120
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5392b9c63230014a0800000000000000
+      internalID: -6624791601181152971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_37
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 123
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fbeb5bccd94ebbc0800000000000000
+      internalID: -3765491025781724173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_38
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 39
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 581a4fba746c7e390800000000000000
+      internalID: -7789039019384069755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_39
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 158
+        width: 49
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4658cdc7df369f890800000000000000
+      internalID: -7423792570370849436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_40
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 37
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e26b57f4bad461e40800000000000000
+      internalID: 5626770182613874222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_41
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 150
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac8d1f1dae083f9f0800000000000000
+      internalID: -435862992891815734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_42
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 53
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edebe7626bd9f15a0800000000000000
+      internalID: -6548341927517962530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_43
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 70
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51f086010d4b4d780800000000000000
+      internalID: -8659097377805168875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_44
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 49
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0f7b964cd7b94260800000000000000
+      internalID: 7082394045722099466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_45
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 72
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e260c61225674ca00800000000000000
+      internalID: 775875130934691374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_46
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 71
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a26e3761768e98a0800000000000000
+      internalID: -6296447407395806553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_47
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 128
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6e20b1bd83f27d70800000000000000
+      internalID: 9039555191983058542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_48
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 125
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0415aa60534b4a080800000000000000
+      internalID: -9177012000836136640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_49
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 160
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b895bbbeeeb3fe60800000000000000
+      internalID: 7994943696073496760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_50
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 168
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cac9364d9ada0d4c0800000000000000
+      internalID: -4264717902195483476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_51
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 51
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3bf287c7791c7540800000000000000
+      internalID: 5006904887968201531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_52
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 103
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e738d785ccac6370800000000000000
+      internalID: 8317212576234092521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_53
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 162
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dd2f63d417942070800000000000000
+      internalID: 8080749747111931344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_54
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 167
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8bfa15efc03f5a30800000000000000
+      internalID: 4206134246447446925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_55
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 39
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a02cc490696f64ad0800000000000000
+      internalID: -2718214200809962998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_56
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 41
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f71ea315c01effcb0800000000000000
+      internalID: -4827892832499211905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_57
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 160
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d0ed40eb74da6f60800000000000000
+      internalID: 8028462914250596560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_58
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 54
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49e9ed2a8a2ddd430800000000000000
+      internalID: 3809432481554144916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_59
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 148
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 730b25ce63ff64f40800000000000000
+      internalID: 5712533788724211767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_60
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 166
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc24f68d855e84a30800000000000000
+      internalID: 4199858822274040525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_61
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 178
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07bd09cbfdfdf8f00800000000000000
+      internalID: 1121360984272853872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_62
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 156
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d54175ac3e5831d0800000000000000
+      internalID: -3370840706520103468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_63
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 63
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d17d220edbcdf68f0800000000000000
+      internalID: -544974321821231331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_64
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 66
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3052d2664f16de80800000000000000
+      internalID: -8154295688141582274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_65
+      rect:
+        serializedVersion: 2
+        x: 1391
+        y: 120
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ddc35a2367ab5e90800000000000000
+      internalID: -7035845948482531888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_66
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 49
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 725a9485f69e57200800000000000000
+      internalID: 177304424782865703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_67
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 39
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 026e1a577aaeff890800000000000000
+      internalID: -7421955655929305568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_68
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 87
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f9e7b8675e9b670800000000000000
+      internalID: 8555121264476200780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_69
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 67
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f75b2989532b2fe40800000000000000
+      internalID: 5688805222585120127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_70
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 87
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f85a1e16cf5c0da10800000000000000
+      internalID: 1932261927906551183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_71
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 75
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ea22f6a0943d4480800000000000000
+      internalID: -8913410291615520028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_72
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 103
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52742a4bbe3156410800000000000000
+      internalID: 1469602756475111205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_73
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 113
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4dda5243a88bfb70800000000000000
+      internalID: 8933884520593808718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_74
+      rect:
+        serializedVersion: 2
+        x: 1788
+        y: 140
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 692280fbaf3b949a0800000000000000
+      internalID: -6248265118471675242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_75
+      rect:
+        serializedVersion: 2
+        x: 1971
+        y: 128
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c9b73a6c564cf2e0800000000000000
+      internalID: -2090718764273780279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_76
+      rect:
+        serializedVersion: 2
+        x: 1977
+        y: 65
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a800f806deac32440800000000000000
+      internalID: 4909991139640017034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_1_level2_77
+      rect:
+        serializedVersion: 2
+        x: 1985
+        y: 64
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de4d71e4d0457e6b0800000000000000
+      internalID: -5267148823065013011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 1537655665
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      floor_1_level2_0: 9189895036576022450
+      floor_1_level2_1: 3689177832009299191
+      floor_1_level2_10: -1388071663159993908
+      floor_1_level2_11: 6617406096776320139
+      floor_1_level2_12: -6170144812265795278
+      floor_1_level2_13: -50416073792930116
+      floor_1_level2_14: 8521708946641238207
+      floor_1_level2_15: -8851104167646329304
+      floor_1_level2_16: -1053109960474054620
+      floor_1_level2_17: -2980703394675464970
+      floor_1_level2_18: -6215536430254626126
+      floor_1_level2_19: 2741599730422437846
+      floor_1_level2_2: -1645389145729209284
+      floor_1_level2_20: -3287878782223389251
+      floor_1_level2_21: -2727564796200680890
+      floor_1_level2_22: -2896064614499631267
+      floor_1_level2_23: 301436537736634230
+      floor_1_level2_24: -952138577493677770
+      floor_1_level2_25: 5407248163433490353
+      floor_1_level2_26: -3104319692676612629
+      floor_1_level2_27: -7129212075956677373
+      floor_1_level2_28: -1102600887084123662
+      floor_1_level2_29: 2529111392197429950
+      floor_1_level2_3: 4578890245103715527
+      floor_1_level2_30: 175837103771943090
+      floor_1_level2_31: 7034864624675124141
+      floor_1_level2_32: -5267399769588302557
+      floor_1_level2_33: 6617569786005523370
+      floor_1_level2_34: 5793907658958093106
+      floor_1_level2_35: 8548225714840855499
+      floor_1_level2_36: -6624791601181152971
+      floor_1_level2_37: -3765491025781724173
+      floor_1_level2_38: -7789039019384069755
+      floor_1_level2_39: -7423792570370849436
+      floor_1_level2_4: 5152954162406122447
+      floor_1_level2_40: 5626770182613874222
+      floor_1_level2_41: -435862992891815734
+      floor_1_level2_42: -6548341927517962530
+      floor_1_level2_43: -8659097377805168875
+      floor_1_level2_44: 7082394045722099466
+      floor_1_level2_45: 775875130934691374
+      floor_1_level2_46: -6296447407395806553
+      floor_1_level2_47: 9039555191983058542
+      floor_1_level2_48: -9177012000836136640
+      floor_1_level2_49: 7994943696073496760
+      floor_1_level2_5: -6685752585906173361
+      floor_1_level2_50: -4264717902195483476
+      floor_1_level2_51: 5006904887968201531
+      floor_1_level2_52: 8317212576234092521
+      floor_1_level2_53: 8080749747111931344
+      floor_1_level2_54: 4206134246447446925
+      floor_1_level2_55: -2718214200809962998
+      floor_1_level2_56: -4827892832499211905
+      floor_1_level2_57: 8028462914250596560
+      floor_1_level2_58: 3809432481554144916
+      floor_1_level2_59: 5712533788724211767
+      floor_1_level2_6: -6492857048425911070
+      floor_1_level2_60: 4199858822274040525
+      floor_1_level2_61: 1121360984272853872
+      floor_1_level2_62: -3370840706520103468
+      floor_1_level2_63: -544974321821231331
+      floor_1_level2_64: -8154295688141582274
+      floor_1_level2_65: -7035845948482531888
+      floor_1_level2_66: 177304424782865703
+      floor_1_level2_67: -7421955655929305568
+      floor_1_level2_68: 8555121264476200780
+      floor_1_level2_69: 5688805222585120127
+      floor_1_level2_7: 4474401111801167355
+      floor_1_level2_70: 1932261927906551183
+      floor_1_level2_71: -8913410291615520028
+      floor_1_level2_72: 1469602756475111205
+      floor_1_level2_73: 8933884520593808718
+      floor_1_level2_74: -6248265118471675242
+      floor_1_level2_75: -2090718764273780279
+      floor_1_level2_76: 4909991139640017034
+      floor_1_level2_77: -5267148823065013011
+      floor_1_level2_8: 5316410380432278395
+      floor_1_level2_9: -1484013183332249322
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

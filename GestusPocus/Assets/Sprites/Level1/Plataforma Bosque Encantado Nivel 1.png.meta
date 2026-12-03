@@ -1,0 +1,1107 @@
+fileFormatVersion: 2
+guid: 760bd460a3724c54c98459711a13d95d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8446889384858600433
+    second: Plataforma Bosque Encantado Nivel 1_0
+  - first:
+      213: -3209203357766451204
+    second: Plataforma Bosque Encantado Nivel 1_1
+  - first:
+      213: 5995949697536735165
+    second: Plataforma Bosque Encantado Nivel 1_2
+  - first:
+      213: -6058693369078269252
+    second: Plataforma Bosque Encantado Nivel 1_3
+  - first:
+      213: -318182151854458411
+    second: Plataforma Bosque Encantado Nivel 1_4
+  - first:
+      213: -3964916967171871641
+    second: Plataforma Bosque Encantado Nivel 1_5
+  - first:
+      213: 5830527162902282522
+    second: Plataforma Bosque Encantado Nivel 1_6
+  - first:
+      213: -5334303293817927391
+    second: Plataforma Bosque Encantado Nivel 1_7
+  - first:
+      213: -844506775862295372
+    second: Plataforma Bosque Encantado Nivel 1_8
+  - first:
+      213: 6298227338921942214
+    second: Plataforma Bosque Encantado Nivel 1_9
+  - first:
+      213: 100433177532647160
+    second: Plataforma Bosque Encantado Nivel 1_10
+  - first:
+      213: -540891090364296166
+    second: Plataforma Bosque Encantado Nivel 1_11
+  - first:
+      213: 154607880921969722
+    second: Plataforma Bosque Encantado Nivel 1_12
+  - first:
+      213: 8430058240183065122
+    second: Plataforma Bosque Encantado Nivel 1_13
+  - first:
+      213: -8737147915133356215
+    second: Plataforma Bosque Encantado Nivel 1_14
+  - first:
+      213: -2750010642690727059
+    second: Plataforma Bosque Encantado Nivel 1_15
+  - first:
+      213: -2725906086194872247
+    second: Plataforma Bosque Encantado Nivel 1_16
+  - first:
+      213: 8914852514001410323
+    second: Plataforma Bosque Encantado Nivel 1_17
+  - first:
+      213: -903063602828212119
+    second: Plataforma Bosque Encantado Nivel 1_18
+  - first:
+      213: -7806528671538976621
+    second: Plataforma Bosque Encantado Nivel 1_19
+  - first:
+      213: 7912555028313732853
+    second: Plataforma Bosque Encantado Nivel 1_20
+  - first:
+      213: 2490057336707546427
+    second: Plataforma Bosque Encantado Nivel 1_21
+  - first:
+      213: 7006519473432928948
+    second: Plataforma Bosque Encantado Nivel 1_22
+  - first:
+      213: 4376178774148278701
+    second: Plataforma Bosque Encantado Nivel 1_23
+  - first:
+      213: -4457575560784555146
+    second: Plataforma Bosque Encantado Nivel 1_24
+  - first:
+      213: -2701863761289521821
+    second: Plataforma Bosque Encantado Nivel 1_25
+  - first:
+      213: 1448936972281779990
+    second: Plataforma Bosque Encantado Nivel 1_26
+  - first:
+      213: -6100739980146693107
+    second: Plataforma Bosque Encantado Nivel 1_27
+  - first:
+      213: 5475027164247636743
+    second: Plataforma Bosque Encantado Nivel 1_28
+  - first:
+      213: -330458733371396036
+    second: Plataforma Bosque Encantado Nivel 1_29
+  - first:
+      213: 5391428093084172855
+    second: Plataforma Bosque Encantado Nivel 1_30
+  - first:
+      213: 7518464230360150881
+    second: Plataforma Bosque Encantado Nivel 1_31
+  - first:
+      213: -3891430272354058088
+    second: Plataforma Bosque Encantado Nivel 1_32
+  - first:
+      213: -2973184826723709538
+    second: Plataforma Bosque Encantado Nivel 1_33
+  - first:
+      213: 2346504648061242261
+    second: Plataforma Bosque Encantado Nivel 1_34
+  - first:
+      213: 5991515475121448287
+    second: Plataforma Bosque Encantado Nivel 1_35
+  - first:
+      213: 3679490068503747290
+    second: Plataforma Bosque Encantado Nivel 1_36
+  - first:
+      213: -8990138492466256501
+    second: Plataforma Bosque Encantado Nivel 1_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 270, z: 0, w: 319}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Plataforma Bosque Encantado Nivel 1_0
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 502
+        width: 349
+        height: 122
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f3c3895421693570800000000000000
+      internalID: 8446889384858600433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma Bosque Encantado Nivel 1_1
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 461
+        width: 293
+        height: 233
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfff6589c8e9673d0800000000000000
+      internalID: -3209203357766451204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma Bosque Encantado Nivel 1_2
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 514
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db7b9c46b74e53350800000000000000
+      internalID: 5995949697536735165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma Bosque Encantado Nivel 1_3
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 530
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cba331d2b723beba0800000000000000
+      internalID: -6058693369078269252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma Bosque Encantado Nivel 1_4
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 506
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d978d8c407959bf0800000000000000
+      internalID: -318182151854458411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma Bosque Encantado Nivel 1_5
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 529
+        width: 150
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76c2dcf7609c9f8c0800000000000000
+      internalID: -3964916967171871641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma Bosque Encantado Nivel 1_6
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 530
+        width: 43
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a118e0e20913ae050800000000000000
+      internalID: 5830527162902282522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma Bosque Encantado Nivel 1_7
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 518
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12949c7aa6fb8f5b0800000000000000
+      internalID: -5334303293817927391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma Bosque Encantado Nivel 1_8
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 529
+        width: 50
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b4415ecf85b744f0800000000000000
+      internalID: -844506775862295372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma Bosque Encantado Nivel 1_9
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 451
+        width: 58
+        height: 98
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cc9813356cc76750800000000000000
+      internalID: 6298227338921942214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma Bosque Encantado Nivel 1_10
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 530
+        width: 120
+        height: 142
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f64f7e517fc46100800000000000000
+      internalID: 100433177532647160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma Bosque Encantado Nivel 1_11
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 482
+        width: 104
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1499a84b6e5e78f0800000000000000
+      internalID: -540891090364296166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma Bosque Encantado Nivel 1_12
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 532
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3474dd6c07452200800000000000000
+      internalID: 154607880921969722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma Bosque Encantado Nivel 1_13
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 530
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22a57f91e459df470800000000000000
+      internalID: 8430058240183065122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma Bosque Encantado Nivel 1_14
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 500
+        width: 170
+        height: 143
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9477e68334a6fb680800000000000000
+      internalID: -8737147915133356215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma Bosque Encantado Nivel 1_15
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 564
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6320e104eff5d9d0800000000000000
+      internalID: -2750010642690727059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma Bosque Encantado Nivel 1_16
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 562
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94087496bd2ab2ad0800000000000000
+      internalID: -2725906086194872247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma Bosque Encantado Nivel 1_17
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 514
+        width: 27
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3195d0ae02be7bb70800000000000000
+      internalID: 8914852514001410323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma Bosque Encantado Nivel 1_18
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 514
+        width: 38
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96807d7107ca773f0800000000000000
+      internalID: -903063602828212119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma Bosque Encantado Nivel 1_19
+      rect:
+        serializedVersion: 2
+        x: 1603
+        y: 516
+        width: 39
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3986404b883a9a390800000000000000
+      internalID: -7806528671538976621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma Bosque Encantado Nivel 1_20
+      rect:
+        serializedVersion: 2
+        x: 1661
+        y: 514
+        width: 64
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f6fe5030ea0fcd60800000000000000
+      internalID: 7912555028313732853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma Bosque Encantado Nivel 1_21
+      rect:
+        serializedVersion: 2
+        x: 1736
+        y: 526
+        width: 45
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3dfec074f57e8220800000000000000
+      internalID: 2490057336707546427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma Bosque Encantado Nivel 1_22
+      rect:
+        serializedVersion: 2
+        x: 1794
+        y: 530
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b2a3d5c6582c3160800000000000000
+      internalID: 7006519473432928948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma Bosque Encantado Nivel 1_23
+      rect:
+        serializedVersion: 2
+        x: 1816
+        y: 535
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da966bab86f4bbc30800000000000000
+      internalID: 4376178774148278701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma Bosque Encantado Nivel 1_24
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 529
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67359fb05a28322c0800000000000000
+      internalID: -4457575560784555146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma Bosque Encantado Nivel 1_25
+      rect:
+        serializedVersion: 2
+        x: 1832
+        y: 476
+        width: 74
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36556d4693d018ad0800000000000000
+      internalID: -2701863761289521821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma Bosque Encantado Nivel 1_26
+      rect:
+        serializedVersion: 2
+        x: 1901
+        y: 549
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61719cedf78ab1410800000000000000
+      internalID: 1448936972281779990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma Bosque Encantado Nivel 1_27
+      rect:
+        serializedVersion: 2
+        x: 1921
+        y: 530
+        width: 61
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0c2558af41d55ba0800000000000000
+      internalID: -6100739980146693107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma Bosque Encantado Nivel 1_28
+      rect:
+        serializedVersion: 2
+        x: 1985
+        y: 514
+        width: 110
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70b389ca2343bfb40800000000000000
+      internalID: 5475027164247636743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma Bosque Encantado Nivel 1_29
+      rect:
+        serializedVersion: 2
+        x: 2104
+        y: 596
+        width: 55
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c30f8786889f96bf0800000000000000
+      internalID: -330458733371396036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma Bosque Encantado Nivel 1_30
+      rect:
+        serializedVersion: 2
+        x: 1880
+        y: 476
+        width: 50
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7320850294332da40800000000000000
+      internalID: 5391428093084172855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma Bosque Encantado Nivel 1_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 73
+        width: 2172
+        height: 359
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 163f81b0263f65860800000000000000
+      internalID: 7518464230360150881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma Bosque Encantado Nivel 1_32
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 97
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8908224f8ccdef9c0800000000000000
+      internalID: -3891430272354058088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma Bosque Encantado Nivel 1_33
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 95
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9d4d8717202db6d0800000000000000
+      internalID: -2973184826723709538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma Bosque Encantado Nivel 1_34
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 120
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59b4e7b8b85709020800000000000000
+      internalID: 2346504648061242261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma Bosque Encantado Nivel 1_35
+      rect:
+        serializedVersion: 2
+        x: 1697
+        y: 95
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f55aed88493262350800000000000000
+      internalID: 5991515475121448287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma Bosque Encantado Nivel 1_36
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 120
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ada5eb7f8bc201330800000000000000
+      internalID: 3679490068503747290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma Bosque Encantado Nivel 1_37
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 95
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b85abf24cac9c3380800000000000000
+      internalID: -8990138492466256501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 1537655665
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Plataforma Bosque Encantado Nivel 1_0: 8446889384858600433
+      Plataforma Bosque Encantado Nivel 1_1: -3209203357766451204
+      Plataforma Bosque Encantado Nivel 1_10: 100433177532647160
+      Plataforma Bosque Encantado Nivel 1_11: -540891090364296166
+      Plataforma Bosque Encantado Nivel 1_12: 154607880921969722
+      Plataforma Bosque Encantado Nivel 1_13: 8430058240183065122
+      Plataforma Bosque Encantado Nivel 1_14: -8737147915133356215
+      Plataforma Bosque Encantado Nivel 1_15: -2750010642690727059
+      Plataforma Bosque Encantado Nivel 1_16: -2725906086194872247
+      Plataforma Bosque Encantado Nivel 1_17: 8914852514001410323
+      Plataforma Bosque Encantado Nivel 1_18: -903063602828212119
+      Plataforma Bosque Encantado Nivel 1_19: -7806528671538976621
+      Plataforma Bosque Encantado Nivel 1_2: 5995949697536735165
+      Plataforma Bosque Encantado Nivel 1_20: 7912555028313732853
+      Plataforma Bosque Encantado Nivel 1_21: 2490057336707546427
+      Plataforma Bosque Encantado Nivel 1_22: 7006519473432928948
+      Plataforma Bosque Encantado Nivel 1_23: 4376178774148278701
+      Plataforma Bosque Encantado Nivel 1_24: -4457575560784555146
+      Plataforma Bosque Encantado Nivel 1_25: -2701863761289521821
+      Plataforma Bosque Encantado Nivel 1_26: 1448936972281779990
+      Plataforma Bosque Encantado Nivel 1_27: -6100739980146693107
+      Plataforma Bosque Encantado Nivel 1_28: 5475027164247636743
+      Plataforma Bosque Encantado Nivel 1_29: -330458733371396036
+      Plataforma Bosque Encantado Nivel 1_3: -6058693369078269252
+      Plataforma Bosque Encantado Nivel 1_30: 5391428093084172855
+      Plataforma Bosque Encantado Nivel 1_31: 7518464230360150881
+      Plataforma Bosque Encantado Nivel 1_32: -3891430272354058088
+      Plataforma Bosque Encantado Nivel 1_33: -2973184826723709538
+      Plataforma Bosque Encantado Nivel 1_34: 2346504648061242261
+      Plataforma Bosque Encantado Nivel 1_35: 5991515475121448287
+      Plataforma Bosque Encantado Nivel 1_36: 3679490068503747290
+      Plataforma Bosque Encantado Nivel 1_37: -8990138492466256501
+      Plataforma Bosque Encantado Nivel 1_4: -318182151854458411
+      Plataforma Bosque Encantado Nivel 1_5: -3964916967171871641
+      Plataforma Bosque Encantado Nivel 1_6: 5830527162902282522
+      Plataforma Bosque Encantado Nivel 1_7: -5334303293817927391
+      Plataforma Bosque Encantado Nivel 1_8: -844506775862295372
+      Plataforma Bosque Encantado Nivel 1_9: 6298227338921942214
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
