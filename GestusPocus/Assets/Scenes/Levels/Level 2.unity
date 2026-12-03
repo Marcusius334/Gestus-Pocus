@@ -790,7 +790,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2072560224442757764, guid: a4d7d1453d8e66d439cad79ff9ca0f62, type: 3}
       propertyPath: m_Size.y
-      value: 11.259661
+      value: 30.546925
       objectReference: {fileID: 0}
     - target: {fileID: 2072560224442757764, guid: a4d7d1453d8e66d439cad79ff9ca0f62, type: 3}
       propertyPath: m_Offset.x
@@ -798,7 +798,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2072560224442757764, guid: a4d7d1453d8e66d439cad79ff9ca0f62, type: 3}
       propertyPath: m_Offset.y
-      value: 0.75757146
+      value: 10.401205
       objectReference: {fileID: 0}
     - target: {fileID: 2072560224442757764, guid: a4d7d1453d8e66d439cad79ff9ca0f62, type: 3}
       propertyPath: m_SpriteTilingProperty.oldSize.x
@@ -4093,15 +4093,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2072560224442757764, guid: a4d7d1453d8e66d439cad79ff9ca0f62, type: 3}
       propertyPath: m_Size.y
-      value: 16.338577
+      value: 32.04065
       objectReference: {fileID: 0}
     - target: {fileID: 2072560224442757764, guid: a4d7d1453d8e66d439cad79ff9ca0f62, type: 3}
       propertyPath: m_Offset.x
-      value: -0.05860448
+      value: -0.05860424
       objectReference: {fileID: 0}
     - target: {fileID: 2072560224442757764, guid: a4d7d1453d8e66d439cad79ff9ca0f62, type: 3}
       propertyPath: m_Offset.y
-      value: 3.493555
+      value: 11.344588
       objectReference: {fileID: 0}
     - target: {fileID: 2072560224442757764, guid: a4d7d1453d8e66d439cad79ff9ca0f62, type: 3}
       propertyPath: m_SpriteTilingProperty.newSize.x
@@ -4228,7 +4228,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2072560224442757764, guid: a4d7d1453d8e66d439cad79ff9ca0f62, type: 3}
       propertyPath: m_Size.y
-      value: 11.339701
+      value: 40.41068
       objectReference: {fileID: 0}
     - target: {fileID: 2072560224442757764, guid: a4d7d1453d8e66d439cad79ff9ca0f62, type: 3}
       propertyPath: m_Offset.x
@@ -4236,7 +4236,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2072560224442757764, guid: a4d7d1453d8e66d439cad79ff9ca0f62, type: 3}
       propertyPath: m_Offset.y
-      value: 0.52596545
+      value: 15.061453
       objectReference: {fileID: 0}
     - target: {fileID: 2072560224442757764, guid: a4d7d1453d8e66d439cad79ff9ca0f62, type: 3}
       propertyPath: m_SpriteTilingProperty.oldSize.x
