@@ -427,3 +427,79 @@ MonoBehaviour:
     top: 222
     bottom: 492
     ground: 478
+  - name: Vaca
+    animationNumber: 2
+    level: 4
+    sheet: {fileID: 2800000, guid: 20857cc1381601c4ca5d4a91365c8002, type: 3}
+    sheetSize: {x: 2172, y: 724}
+    height: 2.8
+    framesPerSecond: 10
+    slotWidth: 362
+    frameEdges:
+    - 0
+    - 350
+    - 698
+    - 1051
+    - 1415
+    - 1781
+    - 2172
+    top: 153
+    bottom: 532
+    ground: 510
+  - name: Paloma
+    animationNumber: 4
+    level: 4
+    sheet: {fileID: 2800000, guid: f4b1155bb619ef04b98b08a398d089a2, type: 3}
+    sheetSize: {x: 2172, y: 724}
+    height: 1.4
+    framesPerSecond: 12
+    slotWidth: 362
+    frameEdges:
+    - 0
+    - 384
+    - 718
+    - 1081
+    - 1440
+    - 1791
+    - 2172
+    top: 199
+    bottom: 549
+    ground: 546
+  - name: Coche
+    animationNumber: 5
+    level: 4
+    sheet: {fileID: 2800000, guid: bf0664b8dd1e8c54d9f1e35c124f54ff, type: 3}
+    sheetSize: {x: 2172, y: 724}
+    height: 2
+    framesPerSecond: 12
+    slotWidth: 362
+    frameEdges:
+    - 0
+    - 358
+    - 721
+    - 1089
+    - 1439
+    - 1806
+    - 2172
+    top: 188
+    bottom: 477
+    ground: 463
+  - name: Bicicleta
+    animationNumber: 7
+    level: 4
+    sheet: {fileID: 2800000, guid: 97a97c330ef25c745baa01407783f5d3, type: 3}
+    sheetSize: {x: 2172, y: 724}
+    height: 2.5
+    framesPerSecond: 12
+    slotWidth: 362
+    frameEdges:
+    - 0
+    - 364
+    - 720
+    - 1077
+    - 1436
+    - 1791
+    - 2172
+    top: 140
+    bottom: 555
+    ground: 541
