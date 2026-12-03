@@ -1,0 +1,353 @@
+fileFormatVersion: 2
+guid: d32cabf95ecc7c04d9266080c0481749
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2413424503521310848
+    second: marco_botones_0
+  - first:
+      213: -5186112658374925555
+    second: marco_botones_1
+  - first:
+      213: -743184699467445052
+    second: marco_botones_2
+  - first:
+      213: -5961852362479531092
+    second: marco_botones_3
+  - first:
+      213: -3474852836326818706
+    second: marco_botones_4
+  - first:
+      213: 1351884243316298187
+    second: marco_botones_5
+  - first:
+      213: -1309638661083505300
+    second: marco_botones_6
+  - first:
+      213: -3163126214922999565
+    second: marco_botones_7
+  - first:
+      213: -2523299969985596742
+    second: marco_botones_8
+  - first:
+      213: 999398851208945656
+    second: marco_botones_9
+  - first:
+      213: -3403104729692329966
+    second: marco_botones_10
+  - first:
+      213: 3352387217826681980
+    second: marco_botones_11
+  - first:
+      213: 8608383095818370824
+    second: marco_botones_12
+  - first:
+      213: -4744553395243310825
+    second: marco_botones_13
+  - first:
+      213: 3264473174899508748
+    second: marco_botones_14
+  - first:
+      213: 1817298955234521904
+    second: marco_botones_15
+  - first:
+      213: -1248600468023864886
+    second: marco_botones_16
+  - first:
+      213: 7461957224363436476
+    second: marco_botones_17
+  - first:
+      213: -4678959929586546178
+    second: marco_botones_18
+  - first:
+      213: 1356260922837724194
+    second: marco_botones_19
+  - first:
+      213: -9158033504558499029
+    second: marco_botones_20
+  - first:
+      213: -2661561768070126601
+    second: marco_botones_21
+  - first:
+      213: 2017333186088590143
+    second: marco_botones_22
+  - first:
+      213: 507130087678552963
+    second: marco_botones_23
+  - first:
+      213: -4259101125121552918
+    second: marco_botones_24
+  - first:
+      213: -5649411990731883162
+    second: marco_botones_25
+  - first:
+      213: -609546455729496297
+    second: marco_botones_26
+  - first:
+      213: -7602596478156297806
+    second: marco_botones_27
+  - first:
+      213: 5949760771766726071
+    second: marco_botones_28
+  - first:
+      213: -7459249729871368990
+    second: marco_botones_29
+  - first:
+      213: -804664269757052454
+    second: marco_botones_30
+  - first:
+      213: 2728941059875143517
+    second: marco_botones_31
+  - first:
+      213: -1448103364050795367
+    second: marco_botones_32
+  - first:
+      213: -4588685072477383144
+    second: marco_botones_33
+  - first:
+      213: 7712553765927287223
+    second: marco_botones_34
+  - first:
+      213: 48667277383176439
+    second: marco_botones_35
+  - first:
+      213: -4015446777997458657
+    second: marco_botones_36
+  - first:
+      213: -6707672811786272207
+    second: marco_botones_37
+  - first:
+      213: -6292731359264339614
+    second: marco_botones_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: marco_botones_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 301
+        width: 500
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d7818d5ced18094fbcdb609e78dd2ad
+      internalID: 2065432554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: marco_botones_1
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 301
+        width: 500
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63fbec43fef569848b282cd884a39725
+      internalID: 1643938601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: marco_botones_2
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 301
+        width: 500
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f21dc6d948c0ffd4da530335ce744dcb
+      internalID: -79255310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: marco_botones_3
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 301
+        width: 500
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66913263b8e287440929471d2563301f
+      internalID: 939349871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: marco_botones_4
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 0
+        width: 2134
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93f284840f07c5743b12cec2ca95c590
+      internalID: -434962538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f0c0ec2a5974f774a8564b3748cf5381
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":543.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      marco_botones_0: 2065432554
+      marco_botones_1: 1643938601
+      marco_botones_2: -79255310
+      marco_botones_3: 939349871
+      marco_botones_4: -434962538
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

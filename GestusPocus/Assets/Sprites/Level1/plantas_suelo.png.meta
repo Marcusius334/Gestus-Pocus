@@ -1,0 +1,1185 @@
+fileFormatVersion: 2
+guid: 0e690a17b727c734e8250a3016bc4b12
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8841774761543059887
+    second: plantas_suelo_0
+  - first:
+      213: 713320399174680687
+    second: plantas_suelo_1
+  - first:
+      213: -6385987150841855774
+    second: plantas_suelo_2
+  - first:
+      213: 8110953274026043133
+    second: plantas_suelo_3
+  - first:
+      213: 3697374200919343186
+    second: plantas_suelo_4
+  - first:
+      213: -2661513870704031611
+    second: plantas_suelo_5
+  - first:
+      213: -8949916758391673372
+    second: plantas_suelo_6
+  - first:
+      213: 442828938732315470
+    second: plantas_suelo_7
+  - first:
+      213: 3329361442251079092
+    second: plantas_suelo_8
+  - first:
+      213: 3055665318605501211
+    second: plantas_suelo_9
+  - first:
+      213: 4654459238913934063
+    second: plantas_suelo_10
+  - first:
+      213: 8810263253052155320
+    second: plantas_suelo_11
+  - first:
+      213: -7918938383711447234
+    second: plantas_suelo_12
+  - first:
+      213: 7223931979442222808
+    second: plantas_suelo_13
+  - first:
+      213: -4446391542893307389
+    second: plantas_suelo_14
+  - first:
+      213: 3135634552787069923
+    second: plantas_suelo_15
+  - first:
+      213: -7206845093751875085
+    second: plantas_suelo_16
+  - first:
+      213: 70540258814417042
+    second: plantas_suelo_17
+  - first:
+      213: 7902962821570623541
+    second: plantas_suelo_18
+  - first:
+      213: 5606566944646443544
+    second: plantas_suelo_19
+  - first:
+      213: -27987098273693990
+    second: plantas_suelo_20
+  - first:
+      213: -5313307932588220023
+    second: plantas_suelo_21
+  - first:
+      213: 6209929140792849222
+    second: plantas_suelo_22
+  - first:
+      213: -5836928936585641385
+    second: plantas_suelo_23
+  - first:
+      213: -6755581364596908106
+    second: plantas_suelo_24
+  - first:
+      213: -4208754311872403215
+    second: plantas_suelo_25
+  - first:
+      213: 4942309755150621300
+    second: plantas_suelo_26
+  - first:
+      213: -8900251192630907437
+    second: plantas_suelo_27
+  - first:
+      213: -8175309549511130535
+    second: plantas_suelo_28
+  - first:
+      213: -5884212248970566676
+    second: plantas_suelo_29
+  - first:
+      213: 1465204545732491061
+    second: plantas_suelo_30
+  - first:
+      213: -3029129007359321662
+    second: plantas_suelo_31
+  - first:
+      213: -1439469085790299899
+    second: plantas_suelo_32
+  - first:
+      213: 4185986752333994712
+    second: plantas_suelo_33
+  - first:
+      213: 3582883960011302747
+    second: plantas_suelo_34
+  - first:
+      213: 5394708839050641520
+    second: plantas_suelo_35
+  - first:
+      213: 3705782359679027172
+    second: plantas_suelo_36
+  - first:
+      213: -715174801318606119
+    second: plantas_suelo_37
+  - first:
+      213: 230203798366713576
+    second: plantas_suelo_38
+  - first:
+      213: -7409627391362599875
+    second: plantas_suelo_39
+  - first:
+      213: 3573215599452109540
+    second: plantas_suelo_40
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: plantas_suelo_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 33
+        width: 1233
+        height: 1025
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 156363a33b4bb4580800000000000000
+      internalID: -8841774761543059887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_1
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 1012
+        width: 276
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f60c8dbaf1936e900800000000000000
+      internalID: 713320399174680687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_2
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 1056
+        width: 164
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e0ccdd458a6067a0800000000000000
+      internalID: -6385987150841855774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_3
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 1078
+        width: 71
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df62d107705ef8070800000000000000
+      internalID: 8110953274026043133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_4
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 947
+        width: 108
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 250cd770f36bf4330800000000000000
+      internalID: 3697374200919343186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_5
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 1044
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58849e36c37601bd0800000000000000
+      internalID: -2661513870704031611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_6
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 1027
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4edafbe70228bc380800000000000000
+      internalID: -8949916758391673372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_7
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 1024
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e432765d29e352600800000000000000
+      internalID: 442828938732315470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_8
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 1010
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bdf14e8794443e20800000000000000
+      internalID: 3329361442251079092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_9
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 980
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1336fbea67e76a20800000000000000
+      internalID: 3055665318605501211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_10
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 995
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe200057406f79040800000000000000
+      internalID: 4654459238913934063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_11
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 996
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b5e9d7ffb7544a70800000000000000
+      internalID: 8810263253052155320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_12
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 982
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e375ca01f774a1290800000000000000
+      internalID: -7918938383711447234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_13
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 944
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d6fc3c7cdf804460800000000000000
+      internalID: 7223931979442222808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_14
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 964
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30a1b81237e3b42c0800000000000000
+      internalID: -4446391542893307389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_15
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 931
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb60503303048b20800000000000000
+      internalID: 3135634552787069923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_16
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 936
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f917ab12942cfb90800000000000000
+      internalID: -7206845093751875085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_17
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 728
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2985ffcddfb9af000800000000000000
+      internalID: 70540258814417042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_18
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 304
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 538f5d480d6fcad60800000000000000
+      internalID: 7902962821570623541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_19
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 304
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81239196ee68ecd40800000000000000
+      internalID: 5606566944646443544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_20
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 278
+        width: 26
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ade3a15e1e19c9ff0800000000000000
+      internalID: -27987098273693990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_21
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 234
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98160df16965346b0800000000000000
+      internalID: -5313307932588220023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_22
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 238
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 643fd45e6a91e2650800000000000000
+      internalID: 6209929140792849222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_23
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 238
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7524d9bbe001ffea0800000000000000
+      internalID: -5836928936585641385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_24
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 224
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bfd3ff9a8a5f32a0800000000000000
+      internalID: -6755581364596908106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_25
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 230
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f8a3f590408795c0800000000000000
+      internalID: -4208754311872403215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_26
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 238
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47a53bd698c969440800000000000000
+      internalID: 4942309755150621300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_27
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 239
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ddec7322b4fb7480800000000000000
+      internalID: -8900251192630907437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_28
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 226
+        width: 41
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 952c78487477b8e80800000000000000
+      internalID: -8175309549511130535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_29
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 240
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce36b1da224175ea0800000000000000
+      internalID: -5884212248970566676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_30
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 246
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5373ca775c3755410800000000000000
+      internalID: 1465204545732491061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_31
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 240
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c91481873f56f5d0800000000000000
+      internalID: -3029129007359321662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_32
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 232
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 509105c3e7af50ce0800000000000000
+      internalID: -1439469085790299899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_33
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 232
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dadb5fd5cc971a30800000000000000
+      internalID: 4185986752333994712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_34
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 246
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b572beb8af5f8b130800000000000000
+      internalID: 3582883960011302747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_35
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 212
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07006425b1bddda40800000000000000
+      internalID: 5394708839050641520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_36
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 221
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e7c39b0c659d6330800000000000000
+      internalID: 3705782359679027172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_37
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 226
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9da081fae403316f0800000000000000
+      internalID: -715174801318606119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_38
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 188
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e6f79b8229d13300800000000000000
+      internalID: 230203798366713576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_39
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 176
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d34f3db3527bb2990800000000000000
+      internalID: -7409627391362599875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: plantas_suelo_40
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 176
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ea3a3fe7ac969130800000000000000
+      internalID: 3573215599452109540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      plantas_suelo_0: -8841774761543059887
+      plantas_suelo_1: 713320399174680687
+      plantas_suelo_10: 4654459238913934063
+      plantas_suelo_11: 8810263253052155320
+      plantas_suelo_12: -7918938383711447234
+      plantas_suelo_13: 7223931979442222808
+      plantas_suelo_14: -4446391542893307389
+      plantas_suelo_15: 3135634552787069923
+      plantas_suelo_16: -7206845093751875085
+      plantas_suelo_17: 70540258814417042
+      plantas_suelo_18: 7902962821570623541
+      plantas_suelo_19: 5606566944646443544
+      plantas_suelo_2: -6385987150841855774
+      plantas_suelo_20: -27987098273693990
+      plantas_suelo_21: -5313307932588220023
+      plantas_suelo_22: 6209929140792849222
+      plantas_suelo_23: -5836928936585641385
+      plantas_suelo_24: -6755581364596908106
+      plantas_suelo_25: -4208754311872403215
+      plantas_suelo_26: 4942309755150621300
+      plantas_suelo_27: -8900251192630907437
+      plantas_suelo_28: -8175309549511130535
+      plantas_suelo_29: -5884212248970566676
+      plantas_suelo_3: 8110953274026043133
+      plantas_suelo_30: 1465204545732491061
+      plantas_suelo_31: -3029129007359321662
+      plantas_suelo_32: -1439469085790299899
+      plantas_suelo_33: 4185986752333994712
+      plantas_suelo_34: 3582883960011302747
+      plantas_suelo_35: 5394708839050641520
+      plantas_suelo_36: 3705782359679027172
+      plantas_suelo_37: -715174801318606119
+      plantas_suelo_38: 230203798366713576
+      plantas_suelo_39: -7409627391362599875
+      plantas_suelo_4: 3697374200919343186
+      plantas_suelo_40: 3573215599452109540
+      plantas_suelo_5: -2661513870704031611
+      plantas_suelo_6: -8949916758391673372
+      plantas_suelo_7: 442828938732315470
+      plantas_suelo_8: 3329361442251079092
+      plantas_suelo_9: 3055665318605501211
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

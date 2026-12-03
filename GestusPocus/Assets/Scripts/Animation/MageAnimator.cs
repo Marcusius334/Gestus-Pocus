@@ -80,6 +80,8 @@ public class MageAnimator : MonoBehaviour
     private const float SheetWidth = 1774f;
     private const float SheetHeight = 887f;
     private const float IdleHeight = 247f; // feet to hat tip in the idle frames
+    private const int TurtleAnimationNumber = 3;
+    private const int FormSortingOrderOffset = 4;
 
     private struct FrameRect
     {
@@ -239,6 +241,8 @@ public class MageAnimator : MonoBehaviour
         if (frames == null || frames.Length == 0) return false;
 
         EnsureFormRenderer();
+        formRenderer.sortingOrder = spriteRenderer.sortingOrder +
+            (animationNumber == TurtleAnimationNumber ? FormSortingOrderOffset : 0);
         activeForm = form;
         activeFormFrames = frames;
         formFrame = 0;
@@ -279,7 +283,7 @@ public class MageAnimator : MonoBehaviour
 
     /// <summary>
     /// The form keeps its own size even though PlayerMovement scales the mage while animating,
-    /// and stands on the bottom of the (scaled) collider.
+    /// and keeps its feet aligned with the collider's unscaled bottom.
     /// </summary>
     private void PlaceFormRenderer()
     {
@@ -288,7 +292,8 @@ public class MageAnimator : MonoBehaviour
             scale.x != 0f ? 1f / scale.x : 1f,
             scale.y != 0f ? 1f / scale.y : 1f,
             1f);
-        formRenderer.transform.localPosition = new Vector3(0f, feetY, 0f);
+        float formFeetY = scale.y != 0f ? feetY / scale.y : feetY;
+        formRenderer.transform.localPosition = new Vector3(0f, formFeetY, 0f);
     }
 
     private Form FindForm(int animationNumber)

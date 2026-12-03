@@ -26,7 +26,7 @@ public class ErrorsManager : MonoBehaviour
         spellErrors--;
         spellErrorsText.text = "Fallos = " + spellErrors;
         if (spellErrors <= 0){
-            sceneLoader.LoadScene("Fail");
+            sceneLoader.LoadFail();
         }
     }
 

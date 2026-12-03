@@ -4,12 +4,14 @@ public static class GameManager
 {
     public static int levelsUnlocked = 1;
     public static int actualLevel = 1;
+    private static string retryScene;
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
     private static void ResetearVariables()
     {
         levelsUnlocked = 1;
         actualLevel = 1;
+        retryScene = null;
     }
 
     public static void SetLevel(int newLevel){
@@ -18,6 +20,14 @@ public static class GameManager
 
     public static void NextLevel(){
         actualLevel++;
+    }
+
+    public static void SetRetryScene(string sceneName){
+        retryScene = sceneName;
+    }
+
+    public static string RetryScene(){
+        return string.IsNullOrEmpty(retryScene) ? StringGameplayLevel() : retryScene;
     }
 
     public static void UnlockLevel(){
@@ -40,6 +50,26 @@ public static class GameManager
 
             default:
                 Debug.Log("Unknown level");
+                return "Start";
+        }
+    }
+
+    public static string StringGameplayLevel(){
+        switch (actualLevel){
+            case 1:
+                return "Spring";
+
+            case 2:
+                return "Summer";
+
+            case 3:
+                return "Autumn";
+
+            case 4:
+                return "Winter";
+
+            default:
+                Debug.LogError($"Unknown gameplay level: {actualLevel}");
                 return "Start";
         }
     }

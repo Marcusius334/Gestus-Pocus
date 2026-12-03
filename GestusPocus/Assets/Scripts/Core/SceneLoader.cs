@@ -24,6 +24,16 @@ public class SceneLoader : MonoBehaviour
         LoadScene(level);
     }
 
+    public void LoadFail(){
+        GameManager.SetRetryScene(SceneManager.GetActiveScene().name);
+        LoadScene("Fail");
+    }
+
+    public void RetryLevel(){
+        string level = GameManager.RetryScene();
+        LoadScene(level);
+    }
+
     //Hay una opción de cargar una escena pesada de forma asíncrona para que no se quede parado mientras carga.
     //Lo dejo aquí debajo por si cargar el nivel fuera demasiado pesado.
     /*

@@ -1,0 +1,977 @@
+fileFormatVersion: 2
+guid: 62810a75b53ef164f9c5200eedbe7816
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1183095120669820669
+    second: Portal_verde_0
+  - first:
+      213: 7431644809195244649
+    second: Portal_verde_1
+  - first:
+      213: 7401364438578960310
+    second: Portal_verde_2
+  - first:
+      213: -8170881924991364857
+    second: Portal_verde_3
+  - first:
+      213: 5421530207211175375
+    second: Portal_verde_4
+  - first:
+      213: 5445584719798309420
+    second: Portal_verde_5
+  - first:
+      213: 702133540702575954
+    second: Portal_verde_6
+  - first:
+      213: -1274250297998313119
+    second: Portal_verde_7
+  - first:
+      213: 8444016993949158434
+    second: Portal_verde_8
+  - first:
+      213: 4171308790654236213
+    second: Portal_verde_9
+  - first:
+      213: 8556051710917243550
+    second: Portal_verde_10
+  - first:
+      213: 6530102247952660350
+    second: Portal_verde_11
+  - first:
+      213: -9186088796231835304
+    second: Portal_verde_12
+  - first:
+      213: 589863621980270863
+    second: Portal_verde_13
+  - first:
+      213: 8520951393455956173
+    second: Portal_verde_14
+  - first:
+      213: 878666611369222079
+    second: Portal_verde_15
+  - first:
+      213: 6980026818220065482
+    second: Portal_verde_16
+  - first:
+      213: -6272015238699984404
+    second: Portal_verde_17
+  - first:
+      213: -6630591661745391404
+    second: Portal_verde_18
+  - first:
+      213: -7023639812872153
+    second: Portal_verde_19
+  - first:
+      213: -7820289549832218198
+    second: Portal_verde_20
+  - first:
+      213: 6853570544170200903
+    second: Portal_verde_21
+  - first:
+      213: 6477603574096890920
+    second: Portal_verde_22
+  - first:
+      213: -3327896681728921852
+    second: Portal_verde_23
+  - first:
+      213: 3967430128525228291
+    second: Portal_verde_24
+  - first:
+      213: 5769181670853794778
+    second: Portal_verde_25
+  - first:
+      213: -3348918732146976804
+    second: Portal_verde_26
+  - first:
+      213: -3429584308744645227
+    second: Portal_verde_27
+  - first:
+      213: -5163184903215803517
+    second: Portal_verde_28
+  - first:
+      213: 948225047849233358
+    second: Portal_verde_29
+  - first:
+      213: 1473183303584664745
+    second: Portal_verde_30
+  - first:
+      213: -3945457094737938104
+    second: Portal_verde_31
+  - first:
+      213: 290078963628626400
+    second: Portal_verde_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Portal_verde_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 119
+        width: 833
+        height: 1332
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3093afc814dc49fe0800000000000000
+      internalID: -1183095120669820669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portal_verde_1
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 1415
+        width: 79
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96c45f45491822760800000000000000
+      internalID: 7431644809195244649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portal_verde_2
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 1477
+        width: 63
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b715b62ebde6b660800000000000000
+      internalID: 7401364438578960310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portal_verde_3
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 1407
+        width: 39
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 701da3f2e223b9e80800000000000000
+      internalID: -8170881924991364857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portal_verde_4
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 1340
+        width: 85
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcd3fdbbff42d3b40800000000000000
+      internalID: 5421530207211175375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portal_verde_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1179
+        width: 97
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c229fd1637a929b40800000000000000
+      internalID: 5445584719798309420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portal_verde_6
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 1345
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25dd6763cba7eb900800000000000000
+      internalID: 702133540702575954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portal_verde_7
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 1269
+        width: 43
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 169ffd0fa14f05ee0800000000000000
+      internalID: -1274250297998313119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portal_verde_8
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 1307
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22c83b9b7bc2f2570800000000000000
+      internalID: 8444016993949158434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portal_verde_9
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 1215
+        width: 15
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 536f86b9e3773e930800000000000000
+      internalID: 4171308790654236213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portal_verde_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 687
+        width: 113
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e92781df2b33db670800000000000000
+      internalID: 8556051710917243550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portal_verde_11
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 901
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e77b23485659f9a50800000000000000
+      internalID: 6530102247952660350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portal_verde_12
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 661
+        width: 82
+        height: 499
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 851e769e8e4748080800000000000000
+      internalID: -9186088796231835304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portal_verde_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 502
+        width: 81
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f013f06c6dd9f2800800000000000000
+      internalID: 589863621980270863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portal_verde_14
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 562
+        width: 43
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc0ef4b7520804670800000000000000
+      internalID: 8520951393455956173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portal_verde_15
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 344
+        width: 102
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbf98aea0a6a13c00800000000000000
+      internalID: 878666611369222079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portal_verde_16
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 180
+        width: 74
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac205bec8690ed060800000000000000
+      internalID: 6980026818220065482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portal_verde_17
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 159
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce95377fe5355f8a0800000000000000
+      internalID: -6272015238699984404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portal_verde_18
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 103
+        width: 43
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d8bff693086bf3a0800000000000000
+      internalID: -6630591661745391404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portal_verde_19
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 97
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7286ceb690c07eff0800000000000000
+      internalID: -7023639812872153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portal_verde_20
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 95
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa91d8d8610c87390800000000000000
+      internalID: -7820289549832218198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portal_verde_21
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 0
+        width: 391
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74f68502916cc1f50800000000000000
+      internalID: 6853570544170200903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portal_verde_22
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 73
+        width: 53
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82c88dd712215e950800000000000000
+      internalID: 6477603574096890920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portal_verde_23
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 18
+        width: 153
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40fa854999fe0d1d0800000000000000
+      internalID: -3327896681728921852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portal_verde_24
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 59
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 309bde97ea42f0730800000000000000
+      internalID: 3967430128525228291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portal_verde_25
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 2
+        width: 37
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adb5fe7c920401050800000000000000
+      internalID: 5769181670853794778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portal_verde_26
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 47
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd75abc08204681d0800000000000000
+      internalID: -3348918732146976804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portal_verde_27
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 0
+        width: 54
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 595950eed3ba760d0800000000000000
+      internalID: -3429584308744645227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portal_verde_28
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 31
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 383992eafaea858b0800000000000000
+      internalID: -5163184903215803517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portal_verde_29
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 25
+        width: 36
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb6e2838a5c82d00800000000000000
+      internalID: 948225047849233358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portal_verde_30
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 47
+        width: 51
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ac433bc86cc17410800000000000000
+      internalID: 1473183303584664745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portal_verde_31
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 19
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 849b99f1dabee39c0800000000000000
+      internalID: -3945457094737938104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portal_verde_32
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 0
+        width: 89
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e1d5efc741960400800000000000000
+      internalID: 290078963628626400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Portal_verde_0: -1183095120669820669
+      Portal_verde_1: 7431644809195244649
+      Portal_verde_10: 8556051710917243550
+      Portal_verde_11: 6530102247952660350
+      Portal_verde_12: -9186088796231835304
+      Portal_verde_13: 589863621980270863
+      Portal_verde_14: 8520951393455956173
+      Portal_verde_15: 878666611369222079
+      Portal_verde_16: 6980026818220065482
+      Portal_verde_17: -6272015238699984404
+      Portal_verde_18: -6630591661745391404
+      Portal_verde_19: -7023639812872153
+      Portal_verde_2: 7401364438578960310
+      Portal_verde_20: -7820289549832218198
+      Portal_verde_21: 6853570544170200903
+      Portal_verde_22: 6477603574096890920
+      Portal_verde_23: -3327896681728921852
+      Portal_verde_24: 3967430128525228291
+      Portal_verde_25: 5769181670853794778
+      Portal_verde_26: -3348918732146976804
+      Portal_verde_27: -3429584308744645227
+      Portal_verde_28: -5163184903215803517
+      Portal_verde_29: 948225047849233358
+      Portal_verde_3: -8170881924991364857
+      Portal_verde_30: 1473183303584664745
+      Portal_verde_31: -3945457094737938104
+      Portal_verde_32: 290078963628626400
+      Portal_verde_4: 5421530207211175375
+      Portal_verde_5: 5445584719798309420
+      Portal_verde_6: 702133540702575954
+      Portal_verde_7: -1274250297998313119
+      Portal_verde_8: 8444016993949158434
+      Portal_verde_9: 4171308790654236213
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

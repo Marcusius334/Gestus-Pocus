@@ -1,0 +1,795 @@
+fileFormatVersion: 2
+guid: cc525662d9e874f4686222532126914d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6742114666408343088
+    second: casita_bosque_0
+  - first:
+      213: 560582640128273909
+    second: casita_bosque_1
+  - first:
+      213: -4171966455943701680
+    second: casita_bosque_2
+  - first:
+      213: -2324170096434339368
+    second: casita_bosque_3
+  - first:
+      213: -6925638785991317999
+    second: casita_bosque_4
+  - first:
+      213: 1061656423365759930
+    second: casita_bosque_5
+  - first:
+      213: 9020472726793265007
+    second: casita_bosque_6
+  - first:
+      213: 3815143255758358342
+    second: casita_bosque_7
+  - first:
+      213: -6069367676638351018
+    second: casita_bosque_8
+  - first:
+      213: -7890589043639178577
+    second: casita_bosque_9
+  - first:
+      213: 8269925714864847331
+    second: casita_bosque_10
+  - first:
+      213: -5906261615587965486
+    second: casita_bosque_11
+  - first:
+      213: 1047643013723593920
+    second: casita_bosque_12
+  - first:
+      213: 3253936985805910628
+    second: casita_bosque_13
+  - first:
+      213: 7896200048801368352
+    second: casita_bosque_14
+  - first:
+      213: -1847193823917331324
+    second: casita_bosque_15
+  - first:
+      213: 7526119748990570189
+    second: casita_bosque_16
+  - first:
+      213: 3842121810672634565
+    second: casita_bosque_17
+  - first:
+      213: 1332587844775732667
+    second: casita_bosque_18
+  - first:
+      213: 4167748199861710471
+    second: casita_bosque_19
+  - first:
+      213: -3397782671789591212
+    second: casita_bosque_20
+  - first:
+      213: -2318442006662499063
+    second: casita_bosque_21
+  - first:
+      213: 5475454312860939912
+    second: casita_bosque_22
+  - first:
+      213: -4480002672698338570
+    second: casita_bosque_23
+  - first:
+      213: -5293273833038516213
+    second: casita_bosque_24
+  - first:
+      213: -1612299592985578606
+    second: casita_bosque_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: casita_bosque_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1252
+        height: 1226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 036783e519dc09d50800000000000000
+      internalID: 6742114666408343088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: casita_bosque_1
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 956
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fda81ce0f697c700800000000000000
+      internalID: 560582640128273909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: casita_bosque_2
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 905
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05b51a2cc923a16c0800000000000000
+      internalID: -4171966455943701680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: casita_bosque_3
+      rect:
+        serializedVersion: 2
+        x: 1189
+        y: 915
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d1227c7c93eebfd0800000000000000
+      internalID: -2324170096434339368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: casita_bosque_4
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 849
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 116e15eb73033ef90800000000000000
+      internalID: -6925638785991317999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: casita_bosque_5
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 839
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab35a3464e2cbbe00800000000000000
+      internalID: 1061656423365759930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: casita_bosque_6
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 832
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6f9c9a07282f2d70800000000000000
+      internalID: 9020472726793265007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: casita_bosque_7
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 835
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64744bed39c12f430800000000000000
+      internalID: 3815143255758358342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: casita_bosque_8
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 676
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 651bbb6414645cba0800000000000000
+      internalID: -6069367676638351018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: casita_bosque_9
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 649
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faa2c49221ffe7290800000000000000
+      internalID: -7890589043639178577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: casita_bosque_10
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 648
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e933692f9da4c270800000000000000
+      internalID: 8269925714864847331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: casita_bosque_11
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 529
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d5ca547a5eb80ea0800000000000000
+      internalID: -5906261615587965486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: casita_bosque_12
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 353
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cc1a6435c9f98e00800000000000000
+      internalID: 1047643013723593920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: casita_bosque_13
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 114
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4627770d27e482d20800000000000000
+      internalID: 3253936985805910628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: casita_bosque_14
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 119
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0294a38cb10f49d60800000000000000
+      internalID: 7896200048801368352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: casita_bosque_15
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 89
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48cac1601037d56e0800000000000000
+      internalID: -1847193823917331324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: casita_bosque_16
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 79
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dce82af5906227860800000000000000
+      internalID: 7526119748990570189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: casita_bosque_17
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 61
+        width: 41
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ca4cec2e65f15530800000000000000
+      internalID: 3842121810672634565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: casita_bosque_18
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 77
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb56cdf959d4e7210800000000000000
+      internalID: 1332587844775732667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: casita_bosque_19
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 56
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78ee706f7e0d6d930800000000000000
+      internalID: 4167748199861710471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: casita_bosque_20
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 13
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 455f00889a6a8d0d0800000000000000
+      internalID: -3397782671789591212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: casita_bosque_21
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 23
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 905b980574d33dfd0800000000000000
+      internalID: -2318442006662499063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: casita_bosque_22
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 31
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 886f4f5ffa8bcfb40800000000000000
+      internalID: 5475454312860939912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: casita_bosque_23
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 31
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f2d3052e45d3d1c0800000000000000
+      internalID: -4480002672698338570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: casita_bosque_24
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 15
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b007eda6e738a86b0800000000000000
+      internalID: -5293273833038516213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: casita_bosque_25
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 19
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29376900016ff99e0800000000000000
+      internalID: -1612299592985578606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      casita_bosque_0: 6742114666408343088
+      casita_bosque_1: 560582640128273909
+      casita_bosque_10: 8269925714864847331
+      casita_bosque_11: -5906261615587965486
+      casita_bosque_12: 1047643013723593920
+      casita_bosque_13: 3253936985805910628
+      casita_bosque_14: 7896200048801368352
+      casita_bosque_15: -1847193823917331324
+      casita_bosque_16: 7526119748990570189
+      casita_bosque_17: 3842121810672634565
+      casita_bosque_18: 1332587844775732667
+      casita_bosque_19: 4167748199861710471
+      casita_bosque_2: -4171966455943701680
+      casita_bosque_20: -3397782671789591212
+      casita_bosque_21: -2318442006662499063
+      casita_bosque_22: 5475454312860939912
+      casita_bosque_23: -4480002672698338570
+      casita_bosque_24: -5293273833038516213
+      casita_bosque_25: -1612299592985578606
+      casita_bosque_3: -2324170096434339368
+      casita_bosque_4: -6925638785991317999
+      casita_bosque_5: 1061656423365759930
+      casita_bosque_6: 9020472726793265007
+      casita_bosque_7: 3815143255758358342
+      casita_bosque_8: -6069367676638351018
+      casita_bosque_9: -7890589043639178577
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

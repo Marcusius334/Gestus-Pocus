@@ -1,0 +1,1159 @@
+fileFormatVersion: 2
+guid: 0f19a97b6206b704fbff12f877049430
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8919151464826880849
+    second: contenedor_magia_0
+  - first:
+      213: -3744134861284381396
+    second: contenedor_magia_1
+  - first:
+      213: 4363884581521703238
+    second: contenedor_magia_2
+  - first:
+      213: 6829493224070163869
+    second: contenedor_magia_3
+  - first:
+      213: -6854176508452622429
+    second: contenedor_magia_4
+  - first:
+      213: 2010567333353937749
+    second: contenedor_magia_5
+  - first:
+      213: 2887226610490860576
+    second: contenedor_magia_6
+  - first:
+      213: -6557396909488212220
+    second: contenedor_magia_7
+  - first:
+      213: 3646412214605100429
+    second: contenedor_magia_8
+  - first:
+      213: 890792993873274812
+    second: contenedor_magia_9
+  - first:
+      213: -7449158190821280647
+    second: contenedor_magia_10
+  - first:
+      213: 3091879813629927932
+    second: contenedor_magia_11
+  - first:
+      213: 1598576228996750919
+    second: contenedor_magia_12
+  - first:
+      213: 7549119500198972223
+    second: contenedor_magia_13
+  - first:
+      213: -3073875823452042753
+    second: contenedor_magia_14
+  - first:
+      213: 7274718569306935630
+    second: contenedor_magia_15
+  - first:
+      213: 1605620106038912241
+    second: contenedor_magia_16
+  - first:
+      213: -467639983457350155
+    second: contenedor_magia_17
+  - first:
+      213: 4953772957600262938
+    second: contenedor_magia_18
+  - first:
+      213: -9011192349125956260
+    second: contenedor_magia_19
+  - first:
+      213: -5705238794108439171
+    second: contenedor_magia_20
+  - first:
+      213: 8827939123264730432
+    second: contenedor_magia_21
+  - first:
+      213: -5122001533559173458
+    second: contenedor_magia_22
+  - first:
+      213: -4843644446878763835
+    second: contenedor_magia_23
+  - first:
+      213: -1816712497985884966
+    second: contenedor_magia_24
+  - first:
+      213: 322458744701267378
+    second: contenedor_magia_25
+  - first:
+      213: -1196543065258420684
+    second: contenedor_magia_26
+  - first:
+      213: 1226778694995494884
+    second: contenedor_magia_27
+  - first:
+      213: -3643708887489369677
+    second: contenedor_magia_28
+  - first:
+      213: 1764710995780398458
+    second: contenedor_magia_29
+  - first:
+      213: 7754900360949947787
+    second: contenedor_magia_30
+  - first:
+      213: 3871304256113706159
+    second: contenedor_magia_31
+  - first:
+      213: 8411974518711695340
+    second: contenedor_magia_32
+  - first:
+      213: -6929526443252356660
+    second: contenedor_magia_33
+  - first:
+      213: 5957646533851484557
+    second: contenedor_magia_34
+  - first:
+      213: 4622142704028191040
+    second: contenedor_magia_35
+  - first:
+      213: -7695301085332423286
+    second: contenedor_magia_36
+  - first:
+      213: 1035624639936567294
+    second: contenedor_magia_37
+  - first:
+      213: 1837344529022724899
+    second: contenedor_magia_38
+  - first:
+      213: -2745308529029373906
+    second: contenedor_magia_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 181, y: 192, z: 189, w: 176}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: contenedor_magia_0
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 1232
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15349e6600137cb70800000000000000
+      internalID: 8919151464826880849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: contenedor_magia_1
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 1163
+        width: 69
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2decf15e292a0cc0800000000000000
+      internalID: -3744134861284381396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: contenedor_magia_2
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 1149
+        width: 105
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 641c762f7e1af8c30800000000000000
+      internalID: 4363884581521703238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: contenedor_magia_3
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 1181
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9da3a037eb37ce50800000000000000
+      internalID: 6829493224070163869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: contenedor_magia_4
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 1163
+        width: 42
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3afaad1d7c211e0a0800000000000000
+      internalID: -6854176508452622429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: contenedor_magia_5
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 1195
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55bd0955658f6eb10800000000000000
+      internalID: 2010567333353937749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: contenedor_magia_6
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 1179
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 024ec581e4d711820800000000000000
+      internalID: 2887226610490860576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: contenedor_magia_7
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 1171
+        width: 27
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 407f5bed0427ff4a0800000000000000
+      internalID: -6557396909488212220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: contenedor_magia_8
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 1173
+        width: 56
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d85be24f698aa9230800000000000000
+      internalID: 3646412214605100429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: contenedor_magia_9
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 1173
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb72930228bbc5c00800000000000000
+      internalID: 890792993873274812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: contenedor_magia_10
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 1195
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 974f760c7164f9890800000000000000
+      internalID: -7449158190821280647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: contenedor_magia_11
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 952
+        width: 116
+        height: 258
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf1ec9b1f4098ea20800000000000000
+      internalID: 3091879813629927932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: contenedor_magia_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1244
+        height: 1164
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74e1cb35c984f2610800000000000000
+      internalID: 1598576228996750919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: contenedor_magia_13
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 1157
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b8550403cd3c860800000000000000
+      internalID: 7549119500198972223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: contenedor_magia_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 661
+        width: 5
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff9ca7389366755d0800000000000000
+      internalID: -3073875823452042753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: contenedor_magia_15
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 72
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e415a74eefdf4f460800000000000000
+      internalID: 7274718569306935630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: contenedor_magia_16
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 36
+        width: 51
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f4aca0cafe484610800000000000000
+      internalID: 1605620106038912241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: contenedor_magia_17
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 70
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fd4147a9eb9289f0800000000000000
+      internalID: -467639983457350155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: contenedor_magia_18
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 82
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1b23bb32465fb440800000000000000
+      internalID: 4953772957600262938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: contenedor_magia_19
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 45
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5d21a34d40d1f280800000000000000
+      internalID: -9011192349125956260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: contenedor_magia_20
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 64
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d75736e5b8be2d0b0800000000000000
+      internalID: -5705238794108439171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: contenedor_magia_21
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 64
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 045b7f43cd3238a70800000000000000
+      internalID: 8827939123264730432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: contenedor_magia_22
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 64
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eae03352ebefae8b0800000000000000
+      internalID: -5122001533559173458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: contenedor_magia_23
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 61
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c47f7dc90be7ccb0800000000000000
+      internalID: -4843644446878763835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: contenedor_magia_24
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 50
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adce982cb9db9c6e0800000000000000
+      internalID: -1816712497985884966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: contenedor_magia_25
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 47
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bd23a4158a997400800000000000000
+      internalID: 322458744701267378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: contenedor_magia_26
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 42
+        width: 34
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43690d4fb66056fe0800000000000000
+      internalID: -1196543065258420684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: contenedor_magia_27
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 46
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e7493d29b4660110800000000000000
+      internalID: 1226778694995494884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: contenedor_magia_28
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 7
+        width: 35
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b923407212fe6dc0800000000000000
+      internalID: -3643708887489369677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: contenedor_magia_29
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 34
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7d67b20d438d7810800000000000000
+      internalID: 1764710995780398458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: contenedor_magia_30
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 50
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d58f28ac0fe9b60800000000000000
+      internalID: 7754900360949947787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: contenedor_magia_31
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 47
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa48d1bb5b2a9b530800000000000000
+      internalID: 3871304256113706159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: contenedor_magia_32
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 0
+        width: 197
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce7b27791465db470800000000000000
+      internalID: 8411974518711695340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: contenedor_magia_33
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 26
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc964400a6065df90800000000000000
+      internalID: -6929526443252356660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: contenedor_magia_34
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 40
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d811e8325ffcda250800000000000000
+      internalID: 5957646533851484557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: contenedor_magia_35
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 36
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04983c6dc46252040800000000000000
+      internalID: 4622142704028191040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: contenedor_magia_36
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 0
+        width: 195
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8d35113f6cc43590800000000000000
+      internalID: -7695301085332423286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: contenedor_magia_37
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 13
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef79f008f174f5e00800000000000000
+      internalID: 1035624639936567294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: contenedor_magia_38
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 0
+        width: 160
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32b286e4d1f8f7910800000000000000
+      internalID: 1837344529022724899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: contenedor_magia_39
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 0
+        width: 66
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e20aa582074b6e9d0800000000000000
+      internalID: -2745308529029373906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 1537655665
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      contenedor_magia_0: 8919151464826880849
+      contenedor_magia_1: -3744134861284381396
+      contenedor_magia_10: -7449158190821280647
+      contenedor_magia_11: 3091879813629927932
+      contenedor_magia_12: 1598576228996750919
+      contenedor_magia_13: 7549119500198972223
+      contenedor_magia_14: -3073875823452042753
+      contenedor_magia_15: 7274718569306935630
+      contenedor_magia_16: 1605620106038912241
+      contenedor_magia_17: -467639983457350155
+      contenedor_magia_18: 4953772957600262938
+      contenedor_magia_19: -9011192349125956260
+      contenedor_magia_2: 4363884581521703238
+      contenedor_magia_20: -5705238794108439171
+      contenedor_magia_21: 8827939123264730432
+      contenedor_magia_22: -5122001533559173458
+      contenedor_magia_23: -4843644446878763835
+      contenedor_magia_24: -1816712497985884966
+      contenedor_magia_25: 322458744701267378
+      contenedor_magia_26: -1196543065258420684
+      contenedor_magia_27: 1226778694995494884
+      contenedor_magia_28: -3643708887489369677
+      contenedor_magia_29: 1764710995780398458
+      contenedor_magia_3: 6829493224070163869
+      contenedor_magia_30: 7754900360949947787
+      contenedor_magia_31: 3871304256113706159
+      contenedor_magia_32: 8411974518711695340
+      contenedor_magia_33: -6929526443252356660
+      contenedor_magia_34: 5957646533851484557
+      contenedor_magia_35: 4622142704028191040
+      contenedor_magia_36: -7695301085332423286
+      contenedor_magia_37: 1035624639936567294
+      contenedor_magia_38: 1837344529022724899
+      contenedor_magia_39: -2745308529029373906
+      contenedor_magia_4: -6854176508452622429
+      contenedor_magia_5: 2010567333353937749
+      contenedor_magia_6: 2887226610490860576
+      contenedor_magia_7: -6557396909488212220
+      contenedor_magia_8: 3646412214605100429
+      contenedor_magia_9: 890792993873274812
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

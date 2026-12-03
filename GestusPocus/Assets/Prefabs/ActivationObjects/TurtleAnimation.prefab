@@ -105,6 +105,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 02ec7790534a6f04a8564f2e8d5ea9f7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TurtleAnimation
-  endPosition: {x: 0, y: 0, z: 0}
+  endPosition: {x: 0, y: -1, z: 0}
   audioManager: {fileID: 0}
   player: {fileID: 0}
