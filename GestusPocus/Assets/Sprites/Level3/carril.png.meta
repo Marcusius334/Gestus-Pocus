@@ -1,0 +1,3265 @@
+fileFormatVersion: 2
+guid: 78a1023712c4a384db155c21e90dd87c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 517554134991737491
+    second: carril_0
+  - first:
+      213: 5763659980339566171
+    second: carril_1
+  - first:
+      213: 5371046956324606331
+    second: carril_2
+  - first:
+      213: 1831073936054679219
+    second: carril_3
+  - first:
+      213: 6037028916047927749
+    second: carril_4
+  - first:
+      213: 3867782961095618030
+    second: carril_5
+  - first:
+      213: 4383858142740844514
+    second: carril_6
+  - first:
+      213: 1005822879448300042
+    second: carril_7
+  - first:
+      213: 3984674407668748310
+    second: carril_8
+  - first:
+      213: 528653668753313553
+    second: carril_9
+  - first:
+      213: -2461489587380632255
+    second: carril_10
+  - first:
+      213: -2284195195470823760
+    second: carril_11
+  - first:
+      213: 8776421837225551506
+    second: carril_12
+  - first:
+      213: 1000201840565918183
+    second: carril_13
+  - first:
+      213: 5108680765455847402
+    second: carril_14
+  - first:
+      213: 5344529103127757734
+    second: carril_15
+  - first:
+      213: -8043751683252537785
+    second: carril_16
+  - first:
+      213: 2850350726364801178
+    second: carril_17
+  - first:
+      213: -3717181690296352751
+    second: carril_18
+  - first:
+      213: 2943050607474656644
+    second: carril_19
+  - first:
+      213: 1215602353017472441
+    second: carril_20
+  - first:
+      213: -6298776241779796768
+    second: carril_21
+  - first:
+      213: 4726170364332693935
+    second: carril_22
+  - first:
+      213: 7457252103520739960
+    second: carril_23
+  - first:
+      213: -4701209690514560639
+    second: carril_24
+  - first:
+      213: -6645070306689265413
+    second: carril_25
+  - first:
+      213: -6892371820447335583
+    second: carril_26
+  - first:
+      213: -8988767828103473222
+    second: carril_27
+  - first:
+      213: -1492620754989676846
+    second: carril_28
+  - first:
+      213: -5694667704925170919
+    second: carril_29
+  - first:
+      213: -1907620141927835403
+    second: carril_30
+  - first:
+      213: 7983014953151350941
+    second: carril_31
+  - first:
+      213: 8802515590776238305
+    second: carril_32
+  - first:
+      213: 4276488739008702558
+    second: carril_33
+  - first:
+      213: -487671474192314712
+    second: carril_34
+  - first:
+      213: 8641172208127161055
+    second: carril_35
+  - first:
+      213: -6294806293501368742
+    second: carril_36
+  - first:
+      213: 234479439371521941
+    second: carril_37
+  - first:
+      213: 7013389916429447745
+    second: carril_38
+  - first:
+      213: 221358215297077802
+    second: carril_39
+  - first:
+      213: -4618263279259416282
+    second: carril_40
+  - first:
+      213: 5243704015694067199
+    second: carril_41
+  - first:
+      213: -2436796161893632809
+    second: carril_42
+  - first:
+      213: 2688774667984609741
+    second: carril_43
+  - first:
+      213: 6624289432030015343
+    second: carril_44
+  - first:
+      213: -4302038703231308647
+    second: carril_45
+  - first:
+      213: -2323003242120060621
+    second: carril_46
+  - first:
+      213: -2562160196427817141
+    second: carril_47
+  - first:
+      213: 1969497138731806608
+    second: carril_48
+  - first:
+      213: 5904018395275244959
+    second: carril_49
+  - first:
+      213: 1899876663095104886
+    second: carril_50
+  - first:
+      213: 6879502144801211763
+    second: carril_51
+  - first:
+      213: -1116150783062998490
+    second: carril_52
+  - first:
+      213: -4343717931934968443
+    second: carril_53
+  - first:
+      213: -5425500428965132049
+    second: carril_54
+  - first:
+      213: -502106554153477836
+    second: carril_55
+  - first:
+      213: -2023855667447353991
+    second: carril_56
+  - first:
+      213: 6185683678452329765
+    second: carril_57
+  - first:
+      213: 6466471842568408921
+    second: carril_58
+  - first:
+      213: -5361535239782259553
+    second: carril_59
+  - first:
+      213: -2406351769548034852
+    second: carril_60
+  - first:
+      213: -2029601226970538121
+    second: carril_61
+  - first:
+      213: 4840740933103846271
+    second: carril_62
+  - first:
+      213: -982822984589820018
+    second: carril_63
+  - first:
+      213: -7107097917865577832
+    second: carril_64
+  - first:
+      213: 3494152150442705235
+    second: carril_65
+  - first:
+      213: 6446769779960509757
+    second: carril_66
+  - first:
+      213: 3449737267309931130
+    second: carril_67
+  - first:
+      213: -6295734827394126473
+    second: carril_68
+  - first:
+      213: 8724130275170343716
+    second: carril_69
+  - first:
+      213: -1700668410283616775
+    second: carril_70
+  - first:
+      213: 5062488432365555886
+    second: carril_71
+  - first:
+      213: 7559386966513325998
+    second: carril_72
+  - first:
+      213: 3581215705325169126
+    second: carril_73
+  - first:
+      213: 611760629853956097
+    second: carril_74
+  - first:
+      213: -6149599366785508361
+    second: carril_75
+  - first:
+      213: 3016619109730057692
+    second: carril_76
+  - first:
+      213: -6905781212001006198
+    second: carril_77
+  - first:
+      213: 1662834285517665655
+    second: carril_78
+  - first:
+      213: 4378458717897200079
+    second: carril_79
+  - first:
+      213: -4867139367025685095
+    second: carril_80
+  - first:
+      213: 4657309742962895398
+    second: carril_81
+  - first:
+      213: 2017519562850538974
+    second: carril_82
+  - first:
+      213: 419598558681872830
+    second: carril_83
+  - first:
+      213: -7895876017070219293
+    second: carril_84
+  - first:
+      213: -543156831880946309
+    second: carril_85
+  - first:
+      213: -3802720654033566483
+    second: carril_86
+  - first:
+      213: 2775254762669171036
+    second: carril_87
+  - first:
+      213: 5452299901979029380
+    second: carril_88
+  - first:
+      213: 4501235834392591727
+    second: carril_89
+  - first:
+      213: 6517750859298131195
+    second: carril_90
+  - first:
+      213: 8806159687061347746
+    second: carril_91
+  - first:
+      213: -406677729857875343
+    second: carril_92
+  - first:
+      213: 8666187095439655772
+    second: carril_93
+  - first:
+      213: -2716955487544577572
+    second: carril_94
+  - first:
+      213: 8450064755332270023
+    second: carril_95
+  - first:
+      213: 8855160011148860117
+    second: carril_96
+  - first:
+      213: 4988750183603054447
+    second: carril_97
+  - first:
+      213: -7477745708987361635
+    second: carril_98
+  - first:
+      213: -8567742467201175692
+    second: carril_99
+  - first:
+      213: 2648515331672971683
+    second: carril_100
+  - first:
+      213: -9083194739579230420
+    second: carril_101
+  - first:
+      213: 2655046480981277549
+    second: carril_102
+  - first:
+      213: 7506072710872318539
+    second: carril_103
+  - first:
+      213: -5902624765271935729
+    second: carril_104
+  - first:
+      213: 4625387859355919987
+    second: carril_105
+  - first:
+      213: -5627593647135535704
+    second: carril_106
+  - first:
+      213: -201509024041979994
+    second: carril_107
+  - first:
+      213: 6978184580793598013
+    second: carril_108
+  - first:
+      213: 1880186170157917131
+    second: carril_109
+  - first:
+      213: 4599577992360247539
+    second: carril_110
+  - first:
+      213: -8115569701746850748
+    second: carril_111
+  - first:
+      213: -675009155677156096
+    second: carril_112
+  - first:
+      213: -5565525562349424976
+    second: carril_113
+  - first:
+      213: -4007457652218235761
+    second: carril_114
+  - first:
+      213: -4234611391847253756
+    second: carril_115
+  - first:
+      213: -5362230321785354548
+    second: carril_116
+  - first:
+      213: -2991025733577473388
+    second: carril_117
+  - first:
+      213: -5738354859181170908
+    second: carril_118
+  - first:
+      213: -6063782629218220864
+    second: carril_119
+  - first:
+      213: 3958272933628166866
+    second: carril_120
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: carril_0
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 677
+        width: 62
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39297306eb8be2700800000000000000
+      internalID: 517554134991737491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_1
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 618
+        width: 127
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5656460732acff40800000000000000
+      internalID: 5763659980339566171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_2
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 675
+        width: 35
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b71dbafefbac98a40800000000000000
+      internalID: 5371046956324606331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_3
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 578
+        width: 108
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b6f30c1b08496910800000000000000
+      internalID: 1831073936054679219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_4
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 673
+        width: 21
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c95cc740d5d7c350800000000000000
+      internalID: 6037028916047927749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_5
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 675
+        width: 78
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeda9685c102da530800000000000000
+      internalID: 3867782961095618030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_6
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 594
+        width: 31
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef85cf01c796dc30800000000000000
+      internalID: 4383858142740844514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_7
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 594
+        width: 116
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0af97c649665fd00800000000000000
+      internalID: 1005822879448300042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_8
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 641
+        width: 53
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6109fa613486c4730800000000000000
+      internalID: 3984674407668748310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_9
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 679
+        width: 14
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11f8f37f5b7265700800000000000000
+      internalID: 528653668753313553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_10
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 691
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 145cad5034807ddd0800000000000000
+      internalID: -2461489587380632255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_11
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 691
+        width: 38
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bebe486298ec40e0800000000000000
+      internalID: -2284195195470823760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_12
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 638
+        width: 48
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2966fc6592d1cc970800000000000000
+      internalID: 8776421837225551506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_13
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 691
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e99f92564e61ed00800000000000000
+      internalID: 1000201840565918183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_14
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 594
+        width: 105
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aefcdd7d61ea5e640800000000000000
+      internalID: 5108680765455847402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_15
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 675
+        width: 12
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a3caab17e49b2a40800000000000000
+      internalID: 5344529103127757734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_16
+      rect:
+        serializedVersion: 2
+        x: 1641
+        y: 594
+        width: 55
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7463842367ade5090800000000000000
+      internalID: -8043751683252537785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_17
+      rect:
+        serializedVersion: 2
+        x: 1724
+        y: 586
+        width: 83
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a98204242ea7e8720800000000000000
+      internalID: 2850350726364801178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_18
+      rect:
+        serializedVersion: 2
+        x: 1808
+        y: 564
+        width: 80
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 110cc4872fae96cc0800000000000000
+      internalID: -3717181690296352751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_19
+      rect:
+        serializedVersion: 2
+        x: 1916
+        y: 691
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 485468e3fe0d7d820800000000000000
+      internalID: 2943050607474656644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_20
+      rect:
+        serializedVersion: 2
+        x: 1945
+        y: 673
+        width: 29
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b54cb746efaed010800000000000000
+      internalID: 1215602353017472441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_21
+      rect:
+        serializedVersion: 2
+        x: 1994
+        y: 675
+        width: 46
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e49b0561604698a0800000000000000
+      internalID: -6298776241779796768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_22
+      rect:
+        serializedVersion: 2
+        x: 1557
+        y: 578
+        width: 73
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa95702f7eab69140800000000000000
+      internalID: 4726170364332693935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_23
+      rect:
+        serializedVersion: 2
+        x: 2083
+        y: 684
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87263e6274b7d7760800000000000000
+      internalID: 7457252103520739960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_24
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 645
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 189614ec1b2f1ceb0800000000000000
+      internalID: -4701209690514560639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_25
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 572
+        width: 86
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf05a4e53c7f7c3a0800000000000000
+      internalID: -6645070306689265413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_26
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 614
+        width: 27
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16bf25eb8506950a0800000000000000
+      internalID: -6892371820447335583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_27
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 643
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab7de6de84b714380800000000000000
+      internalID: -8988767828103473222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_28
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 626
+        width: 12
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d60772e455294be0800000000000000
+      internalID: -1492620754989676846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_29
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 626
+        width: 48
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 913db0ed4e978f0b0800000000000000
+      internalID: -5694667704925170919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_30
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 580
+        width: 83
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f8d2028695c685e0800000000000000
+      internalID: -1907620141927835403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_31
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 578
+        width: 104
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d98c737ddcd59ce60800000000000000
+      internalID: 7983014953151350941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_32
+      rect:
+        serializedVersion: 2
+        x: 1273
+        y: 640
+        width: 29
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e03e06ca41d82a70800000000000000
+      internalID: 8802515590776238305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_33
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 532
+        width: 92
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e58629ea9d3295b30800000000000000
+      internalID: 4276488739008702558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_34
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 651
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ae0da5c0617b39f0800000000000000
+      internalID: -487671474192314712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_35
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 637
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd2b564275c9be770800000000000000
+      internalID: 8641172208127161055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_36
+      rect:
+        serializedVersion: 2
+        x: 1921
+        y: 586
+        width: 41
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5625f1070b54a8a0800000000000000
+      internalID: -6294806293501368742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_37
+      rect:
+        serializedVersion: 2
+        x: 2087
+        y: 570
+        width: 64
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59f4fdacec9014300800000000000000
+      internalID: 234479439371521941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_38
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 554
+        width: 84
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 142751078f0945160800000000000000
+      internalID: 7013389916429447745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_39
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 642
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2295eebf1c621300800000000000000
+      internalID: 221358215297077802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_40
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 608
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62903802402a8efb0800000000000000
+      internalID: -4618263279259416282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_41
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 622
+        width: 28
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff5fbba150165c840800000000000000
+      internalID: 5243704015694067199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_42
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 632
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d47b4c2dc2ce2ed0800000000000000
+      internalID: -2436796161893632809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_43
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 602
+        width: 27
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc1aa469052705520800000000000000
+      internalID: 2688774667984609741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_44
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 642
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6fe58534243eeb50800000000000000
+      internalID: 6624289432030015343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_45
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 578
+        width: 41
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99c6ae3b7961c44c0800000000000000
+      internalID: -4302038703231308647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_46
+      rect:
+        serializedVersion: 2
+        x: 1549
+        y: 640
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3316a5debd803cfd0800000000000000
+      internalID: -2323003242120060621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_47
+      rect:
+        serializedVersion: 2
+        x: 1695
+        y: 623
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4f564250e0617cd0800000000000000
+      internalID: -2562160196427817141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_48
+      rect:
+        serializedVersion: 2
+        x: 1906
+        y: 634
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09fe14c763f055b10800000000000000
+      internalID: 1969497138731806608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_49
+      rect:
+        serializedVersion: 2
+        x: 1961
+        y: 610
+        width: 65
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f95b0cd13794fe150800000000000000
+      internalID: 5904018395275244959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_50
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 626
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67596d452c7bd5a10800000000000000
+      internalID: 1899876663095104886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_51
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 610
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3750a6460c6e87f50800000000000000
+      internalID: 6879502144801211763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_52
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 623
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62281c3c6c2a280f0800000000000000
+      internalID: -1116150783062998490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_53
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 578
+        width: 49
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 585958e0e8308b3c0800000000000000
+      internalID: -4343717931934968443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_54
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 618
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8cdcafa10c4b4b0800000000000000
+      internalID: -5425500428965132049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_55
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 580
+        width: 44
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4395940dfb82809f0800000000000000
+      internalID: -502106554153477836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_56
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 600
+        width: 47
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97da3294ef1d9e3e0800000000000000
+      internalID: -2023855667447353991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_57
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 596
+        width: 33
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52d251b4886f7d550800000000000000
+      internalID: 6185683678452329765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_58
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 580
+        width: 31
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95f0b5641e58db950800000000000000
+      internalID: 6466471842568408921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_59
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 624
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f942a062b100895b0800000000000000
+      internalID: -5361535239782259553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_60
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 627
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdce473a0dbea9ed0800000000000000
+      internalID: -2406351769548034852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_61
+      rect:
+        serializedVersion: 2
+        x: 1677
+        y: 624
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77f59b6ff6865d3e0800000000000000
+      internalID: -2029601226970538121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_62
+      rect:
+        serializedVersion: 2
+        x: 1888
+        y: 626
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7309573b34cd2340800000000000000
+      internalID: 4840740933103846271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_63
+      rect:
+        serializedVersion: 2
+        x: 2025
+        y: 610
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8f3f66e3bf4c52f0800000000000000
+      internalID: -982822984589820018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_64
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 610
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89234b549148e5d90800000000000000
+      internalID: -7107097917865577832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_65
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 612
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3510e463ed8bd7030800000000000000
+      internalID: 3494152150442705235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_66
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 610
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d35f44b55f6877950800000000000000
+      internalID: 6446769779960509757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_67
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 607
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7a6f6264cdefdf20800000000000000
+      internalID: 3449737267309931130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_68
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 594
+        width: 31
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77d2e1dd78e01a8a0800000000000000
+      internalID: -6295734827394126473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_69
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 604
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42b52c94346521970800000000000000
+      internalID: 8724130275170343716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_70
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 602
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f5115467130668e0800000000000000
+      internalID: -1700668410283616775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_71
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 608
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea05ca23862914640800000000000000
+      internalID: 5062488432365555886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_72
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 578
+        width: 35
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea79eba056658e860800000000000000
+      internalID: 7559386966513325998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_73
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 608
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e9e4fbb5b803b130800000000000000
+      internalID: 3581215705325169126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_74
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 598
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 108a3063d096d7800800000000000000
+      internalID: 611760629853956097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_75
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 609
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fb58c735fb38aaa0800000000000000
+      internalID: -6149599366785508361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_76
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 586
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd7d1af81f2dd920800000000000000
+      internalID: 3016619109730057692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_77
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 578
+        width: 40
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8d0d1a739cb920a0800000000000000
+      internalID: -6905781212001006198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_78
+      rect:
+        serializedVersion: 2
+        x: 1635
+        y: 568
+        width: 49
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 775fe9cf8f2931710800000000000000
+      internalID: 1662834285517665655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_79
+      rect:
+        serializedVersion: 2
+        x: 1689
+        y: 602
+        width: 28
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc199ff710963cc30800000000000000
+      internalID: 4378458717897200079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_80
+      rect:
+        serializedVersion: 2
+        x: 1882
+        y: 609
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99d4d1c6882747cb0800000000000000
+      internalID: -4867139367025685095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_81
+      rect:
+        serializedVersion: 2
+        x: 1886
+        y: 592
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62ae446298612a040800000000000000
+      internalID: 4657309742962895398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_82
+      rect:
+        serializedVersion: 2
+        x: 1906
+        y: 610
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed59b176a5baffb10800000000000000
+      internalID: 2017519562850538974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_83
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 596
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb9bf7e7aa6b2d500800000000000000
+      internalID: 419598558681872830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_84
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 594
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3efd00cb8963c6290800000000000000
+      internalID: -7895876017070219293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_85
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 596
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7dd86a3db15678f0800000000000000
+      internalID: -543156831880946309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_86
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 594
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de4c94c76b50a3bc0800000000000000
+      internalID: -3802720654033566483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_87
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 570
+        width: 47
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c516b12b08fa38620800000000000000
+      internalID: 2775254762669171036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_88
+      rect:
+        serializedVersion: 2
+        x: 1719
+        y: 595
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48f6b529fd57aab40800000000000000
+      internalID: 5452299901979029380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_89
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 598
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6dba3f842a977e30800000000000000
+      internalID: 4501235834392591727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_90
+      rect:
+        serializedVersion: 2
+        x: 1898
+        y: 578
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc46febfd3b37a50800000000000000
+      internalID: 6517750859298131195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_91
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 578
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ad18ae0493c53a70800000000000000
+      internalID: 8806159687061347746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_92
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 578
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17252c562c03b5af0800000000000000
+      internalID: -406677729857875343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_93
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 578
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5341c47f3b744870800000000000000
+      internalID: 8666187095439655772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_94
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 578
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd17b5e016f6b4ad0800000000000000
+      internalID: -2716955487544577572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_95
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 580
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c7c0a6ef19a44570800000000000000
+      internalID: 8450064755332270023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_96
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 580
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5da95cd0d19d3ea70800000000000000
+      internalID: 8855160011148860117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_97
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 15
+        width: 2162
+        height: 514
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6723d64cd99b3540800000000000000
+      internalID: 4988750183603054447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_98
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 514
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d965b1f75e5b93890800000000000000
+      internalID: -7477745708987361635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_99
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 506
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47fe173be93491980800000000000000
+      internalID: -8567742467201175692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_100
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 224
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a91b8669aa61c420800000000000000
+      internalID: 2648515331672971683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_101
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 224
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c27eea9528202f180800000000000000
+      internalID: -9083194739579230420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_102
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 232
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6b3a0915be98d420800000000000000
+      internalID: 2655046480981277549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_103
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 209
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b424cc59c5dea2860800000000000000
+      internalID: 7506072710872318539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_104
+      rect:
+        serializedVersion: 2
+        x: 1725
+        y: 136
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f05fa87ac0aa51ea0800000000000000
+      internalID: -5902624765271935729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_105
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 144
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 376605170cda03040800000000000000
+      internalID: 4625387859355919987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_106
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 95
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8adcd3ae465c6e1b0800000000000000
+      internalID: -5627593647135535704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_107
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 112
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6af21fa3c98143df0800000000000000
+      internalID: -201509024041979994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_108
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 112
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d308f4b77ed77d060800000000000000
+      internalID: 6978184580793598013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_109
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 100
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc36ddf2c53c71a10800000000000000
+      internalID: 1880186170157917131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_110
+      rect:
+        serializedVersion: 2
+        x: 1842
+        y: 110
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f0465f70dbf4df30800000000000000
+      internalID: 4599577992360247539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_111
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 95
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 444c479ba54bf5f80800000000000000
+      internalID: -8115569701746850748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_112
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 95
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00d0abfcfb2e1a6f0800000000000000
+      internalID: -675009155677156096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_113
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 96
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0be6ecb0df743c2b0800000000000000
+      internalID: -5565525562349424976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_114
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 95
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f847c1b6f76a268c0800000000000000
+      internalID: -4007457652218235761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_115
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 104
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4093f130063ab35c0800000000000000
+      internalID: -4234611391847253756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_116
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 87
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc6c722cee78595b0800000000000000
+      internalID: -5362230321785354548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_117
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 79
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 492001441fdbd76d0800000000000000
+      internalID: -2991025733577473388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_118
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 79
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42f9e5f98a44d50b0800000000000000
+      internalID: -5738354859181170908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_119
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 63
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c4834673dd19dba0800000000000000
+      internalID: -6063782629218220864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: carril_120
+      rect:
+        serializedVersion: 2
+        x: 2106
+        y: 50
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d243f4e24c9ee630800000000000000
+      internalID: 3958272933628166866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      carril_0: 517554134991737491
+      carril_1: 5763659980339566171
+      carril_10: -2461489587380632255
+      carril_100: 2648515331672971683
+      carril_101: -9083194739579230420
+      carril_102: 2655046480981277549
+      carril_103: 7506072710872318539
+      carril_104: -5902624765271935729
+      carril_105: 4625387859355919987
+      carril_106: -5627593647135535704
+      carril_107: -201509024041979994
+      carril_108: 6978184580793598013
+      carril_109: 1880186170157917131
+      carril_11: -2284195195470823760
+      carril_110: 4599577992360247539
+      carril_111: -8115569701746850748
+      carril_112: -675009155677156096
+      carril_113: -5565525562349424976
+      carril_114: -4007457652218235761
+      carril_115: -4234611391847253756
+      carril_116: -5362230321785354548
+      carril_117: -2991025733577473388
+      carril_118: -5738354859181170908
+      carril_119: -6063782629218220864
+      carril_12: 8776421837225551506
+      carril_120: 3958272933628166866
+      carril_13: 1000201840565918183
+      carril_14: 5108680765455847402
+      carril_15: 5344529103127757734
+      carril_16: -8043751683252537785
+      carril_17: 2850350726364801178
+      carril_18: -3717181690296352751
+      carril_19: 2943050607474656644
+      carril_2: 5371046956324606331
+      carril_20: 1215602353017472441
+      carril_21: -6298776241779796768
+      carril_22: 4726170364332693935
+      carril_23: 7457252103520739960
+      carril_24: -4701209690514560639
+      carril_25: -6645070306689265413
+      carril_26: -6892371820447335583
+      carril_27: -8988767828103473222
+      carril_28: -1492620754989676846
+      carril_29: -5694667704925170919
+      carril_3: 1831073936054679219
+      carril_30: -1907620141927835403
+      carril_31: 7983014953151350941
+      carril_32: 8802515590776238305
+      carril_33: 4276488739008702558
+      carril_34: -487671474192314712
+      carril_35: 8641172208127161055
+      carril_36: -6294806293501368742
+      carril_37: 234479439371521941
+      carril_38: 7013389916429447745
+      carril_39: 221358215297077802
+      carril_4: 6037028916047927749
+      carril_40: -4618263279259416282
+      carril_41: 5243704015694067199
+      carril_42: -2436796161893632809
+      carril_43: 2688774667984609741
+      carril_44: 6624289432030015343
+      carril_45: -4302038703231308647
+      carril_46: -2323003242120060621
+      carril_47: -2562160196427817141
+      carril_48: 1969497138731806608
+      carril_49: 5904018395275244959
+      carril_5: 3867782961095618030
+      carril_50: 1899876663095104886
+      carril_51: 6879502144801211763
+      carril_52: -1116150783062998490
+      carril_53: -4343717931934968443
+      carril_54: -5425500428965132049
+      carril_55: -502106554153477836
+      carril_56: -2023855667447353991
+      carril_57: 6185683678452329765
+      carril_58: 6466471842568408921
+      carril_59: -5361535239782259553
+      carril_6: 4383858142740844514
+      carril_60: -2406351769548034852
+      carril_61: -2029601226970538121
+      carril_62: 4840740933103846271
+      carril_63: -982822984589820018
+      carril_64: -7107097917865577832
+      carril_65: 3494152150442705235
+      carril_66: 6446769779960509757
+      carril_67: 3449737267309931130
+      carril_68: -6295734827394126473
+      carril_69: 8724130275170343716
+      carril_7: 1005822879448300042
+      carril_70: -1700668410283616775
+      carril_71: 5062488432365555886
+      carril_72: 7559386966513325998
+      carril_73: 3581215705325169126
+      carril_74: 611760629853956097
+      carril_75: -6149599366785508361
+      carril_76: 3016619109730057692
+      carril_77: -6905781212001006198
+      carril_78: 1662834285517665655
+      carril_79: 4378458717897200079
+      carril_8: 3984674407668748310
+      carril_80: -4867139367025685095
+      carril_81: 4657309742962895398
+      carril_82: 2017519562850538974
+      carril_83: 419598558681872830
+      carril_84: -7895876017070219293
+      carril_85: -543156831880946309
+      carril_86: -3802720654033566483
+      carril_87: 2775254762669171036
+      carril_88: 5452299901979029380
+      carril_89: 4501235834392591727
+      carril_9: 528653668753313553
+      carril_90: 6517750859298131195
+      carril_91: 8806159687061347746
+      carril_92: -406677729857875343
+      carril_93: 8666187095439655772
+      carril_94: -2716955487544577572
+      carril_95: 8450064755332270023
+      carril_96: 8855160011148860117
+      carril_97: 4988750183603054447
+      carril_98: -7477745708987361635
+      carril_99: -8567742467201175692
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
