@@ -187,6 +187,10 @@ PrefabInstance:
       propertyPath: endPosition.y
       value: 3
       objectReference: {fileID: 0}
+    - target: {fileID: 2463435047488525752, guid: 32e68e11d3dd265479a90d83ecaa8995, type: 3}
+      propertyPath: keepCurrentHeight
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5355392332240610163, guid: 32e68e11d3dd265479a90d83ecaa8995, type: 3}
       propertyPath: m_Name
       value: TruckAnimation
@@ -315,7 +319,7 @@ GameObject:
   m_Component:
   - component: {fileID: 107480938}
   - component: {fileID: 107480939}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Plataforma de piedra nevada con hiedra
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -636,7 +640,7 @@ PrefabInstance:
       objectReference: {fileID: 2143150772}
     - target: {fileID: 1069125884423146279, guid: f9f05f249af9a1b459d5082a8558b11e, type: 3}
       propertyPath: endPosition.x
-      value: 56
+      value: 49
       objectReference: {fileID: 0}
     - target: {fileID: 1069125884423146279, guid: f9f05f249af9a1b459d5082a8558b11e, type: 3}
       propertyPath: endPosition.y
@@ -2174,23 +2178,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3988862068258639587, guid: 1849fd8793e2ac74897afb7a41b9b612, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3988862068258639587, guid: 1849fd8793e2ac74897afb7a41b9b612, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6577543184488067556, guid: 1849fd8793e2ac74897afb7a41b9b612, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6577543184488067556, guid: 1849fd8793e2ac74897afb7a41b9b612, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6577543184488067556, guid: 1849fd8793e2ac74897afb7a41b9b612, type: 3}
       propertyPath: m_AnchorMin.x
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8649073657670344898, guid: 1849fd8793e2ac74897afb7a41b9b612, type: 3}
       propertyPath: m_Name
@@ -2198,7 +2202,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8649073657670344898, guid: 1849fd8793e2ac74897afb7a41b9b612, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3328,6 +3332,10 @@ PrefabInstance:
       propertyPath: endPosition.y
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 2463435047488525752, guid: 32e68e11d3dd265479a90d83ecaa8995, type: 3}
+      propertyPath: keepCurrentHeight
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5355392332240610163, guid: 32e68e11d3dd265479a90d83ecaa8995, type: 3}
       propertyPath: m_Name
       value: TruckAnimation
@@ -3871,7 +3879,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0.009, y: -0.002, z: 0}
-  m_LocalScale: {x: 0.08580513, y: 0.09611618, z: 0.21731867}
+  m_LocalScale: {x: 0.08519849, y: 0.09543663, z: 0.21578223}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 944188988}
@@ -4934,7 +4942,7 @@ Transform:
   m_GameObject: {fileID: 1470459795}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.173, y: 0.07, z: -1}
+  m_LocalPosition: {x: -0.173, y: 0.23, z: -1}
   m_LocalScale: {x: -0.031970926, y: 0.26913595, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -6084,6 +6092,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6651224213566648789, guid: c329f9efabeb44a4da2f2e9fe54497c5, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8448463622584745164, guid: c329f9efabeb44a4da2f2e9fe54497c5, type: 3}
       propertyPath: player
       value: 
@@ -6099,6 +6111,10 @@ PrefabInstance:
     - target: {fileID: 8448463622584745164, guid: c329f9efabeb44a4da2f2e9fe54497c5, type: 3}
       propertyPath: endPosition.y
       value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8448463622584745164, guid: c329f9efabeb44a4da2f2e9fe54497c5, type: 3}
+      propertyPath: keepCurrentHeight
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -6497,7 +6513,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2808762751258989589, guid: d3d2c40261a9d0e4e9a8415139fbba17, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5740392763296769482, guid: d3d2c40261a9d0e4e9a8415139fbba17, type: 3}
       propertyPath: explanation
@@ -6664,6 +6680,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 25.663
       objectReference: {fileID: 0}
+    - target: {fileID: 6651224213566648789, guid: c329f9efabeb44a4da2f2e9fe54497c5, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6773832462618919313, guid: c329f9efabeb44a4da2f2e9fe54497c5, type: 3}
       propertyPath: m_Size.x
       value: 0.6375144
@@ -6686,6 +6706,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8448463622584745164, guid: c329f9efabeb44a4da2f2e9fe54497c5, type: 3}
       propertyPath: endPosition.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8448463622584745164, guid: c329f9efabeb44a4da2f2e9fe54497c5, type: 3}
+      propertyPath: keepCurrentHeight
       value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents:
@@ -6761,6 +6785,10 @@ PrefabInstance:
       propertyPath: endPosition.y
       value: -1
       objectReference: {fileID: 0}
+    - target: {fileID: 2463435047488525752, guid: 32e68e11d3dd265479a90d83ecaa8995, type: 3}
+      propertyPath: keepCurrentHeight
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5355392332240610163, guid: 32e68e11d3dd265479a90d83ecaa8995, type: 3}
       propertyPath: m_Name
       value: TruckAnimation
@@ -6808,6 +6836,10 @@ PrefabInstance:
     - target: {fileID: 1069125884423146279, guid: f9f05f249af9a1b459d5082a8558b11e, type: 3}
       propertyPath: endPosition.y
       value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1069125884423146279, guid: f9f05f249af9a1b459d5082a8558b11e, type: 3}
+      propertyPath: keepCurrentHeight
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1100796297587381508, guid: f9f05f249af9a1b459d5082a8558b11e, type: 3}
       propertyPath: m_Name
@@ -6900,7 +6932,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7051720459289588780, guid: 3ab58c14f5b5d7a418db30f04b4b7297, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2.37
+      value: -0.32
       objectReference: {fileID: 0}
     - target: {fileID: 7051720459289588780, guid: 3ab58c14f5b5d7a418db30f04b4b7297, type: 3}
       propertyPath: m_LocalPosition.z
