@@ -972,6 +972,14 @@ PrefabInstance:
       propertyPath: m_LocalPosition.y
       value: -0.98
       objectReference: {fileID: 0}
+    - target: {fileID: 8100652251067252612, guid: 27782b03656fb9f42a26a433c611c891, type: 3}
+      propertyPath: m_Offset.y
+      value: -0.011152069
+      objectReference: {fileID: 0}
+    - target: {fileID: 8100652251067252612, guid: 27782b03656fb9f42a26a433c611c891, type: 3}
+      propertyPath: m_Size.y
+      value: 0.977695862
+      objectReference: {fileID: 0}
     - target: {fileID: 4085019496714238855, guid: 27782b03656fb9f42a26a433c611c891, type: 3}
       propertyPath: m_LocalPosition.z
       value: 1
@@ -1045,6 +1053,14 @@ PrefabInstance:
     - target: {fileID: 4085019496714238855, guid: 27782b03656fb9f42a26a433c611c891, type: 3}
       propertyPath: m_LocalPosition.y
       value: 11.41
+      objectReference: {fileID: 0}
+    - target: {fileID: 8100652251067252612, guid: 27782b03656fb9f42a26a433c611c891, type: 3}
+      propertyPath: m_Offset.y
+      value: -0.330855576
+      objectReference: {fileID: 0}
+    - target: {fileID: 8100652251067252612, guid: 27782b03656fb9f42a26a433c611c891, type: 3}
+      propertyPath: m_Size.y
+      value: 0.338288849
       objectReference: {fileID: 0}
     - target: {fileID: 4085019496714238855, guid: 27782b03656fb9f42a26a433c611c891, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1251,6 +1267,14 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5054125266140011864, guid: 50d961e2009d1684484aca1458e787c4, type: 3}
+      propertyPath: m_SortingOrder
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: 5244074947052269870, guid: 50d961e2009d1684484aca1458e787c4, type: 3}
+      propertyPath: showShadow
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4253756726711388575, guid: 50d961e2009d1684484aca1458e787c4, type: 3}
       propertyPath: audioManager
       value: 
@@ -1265,39 +1289,39 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4253756726711388575, guid: 50d961e2009d1684484aca1458e787c4, type: 3}
       propertyPath: 'levelClues.Array.data[0]'
-      value: Los coches pueden cruzar grandes distancias
+      value: "Los coches pueden circular por las autopistas mágicas."
       objectReference: {fileID: 0}
     - target: {fileID: 4253756726711388575, guid: 50d961e2009d1684484aca1458e787c4, type: 3}
       propertyPath: 'levelClues.Array.data[1]'
-      value: "Quiz\xE1 un cami\xF3n te pueda ayudar con todos esos regalos."
+      value: "¿Y si utilizaras un camión para transportar todos esos regalos?"
       objectReference: {fileID: 0}
     - target: {fileID: 4253756726711388575, guid: 50d961e2009d1684484aca1458e787c4, type: 3}
       propertyPath: 'levelClues.Array.data[2]'
-      value: Los coches pueden subir rampas
+      value: "¡Conviértete en coche para superar esta rampa!"
       objectReference: {fileID: 0}
     - target: {fileID: 4253756726711388575, guid: 50d961e2009d1684484aca1458e787c4, type: 3}
       propertyPath: 'levelClues.Array.data[3]'
-      value: Necesitas romper esa pared
+      value: "Necesitas un vehículo lo suficientemente fuerte para llevar todos esos regalos"
       objectReference: {fileID: 0}
     - target: {fileID: 4253756726711388575, guid: 50d961e2009d1684484aca1458e787c4, type: 3}
       propertyPath: 'levelClues.Array.data[4]'
-      value: Las bicis pueden pasar por cuerdas
+      value: "Solo las bicicletas pueden circular por los carriles bici mágicos."
       objectReference: {fileID: 0}
     - target: {fileID: 4253756726711388575, guid: 50d961e2009d1684484aca1458e787c4, type: 3}
       propertyPath: 'levelClues.Array.data[5]'
-      value: "Los camiones son m\xE1s fuertes de lo que parece"
+      value: "¡Utiliza la fuerza del camión para despejar el camino!"
       objectReference: {fileID: 0}
     - target: {fileID: 4253756726711388575, guid: 50d961e2009d1684484aca1458e787c4, type: 3}
       propertyPath: 'levelClues.Array.data[6]'
-      value: "Las bicicletas son gr\xE1ciles"
+      value: "Las bicicletas son perfectas para este camino."
       objectReference: {fileID: 0}
     - target: {fileID: 4253756726711388575, guid: 50d961e2009d1684484aca1458e787c4, type: 3}
       propertyPath: 'levelClues.Array.data[7]'
-      value: "Con el coche llegar\xE1s a la meta"
+      value: "La última autopista mágica te llevará hasta la meta. ¡Conviértete en coche!"
       objectReference: {fileID: 0}
     - target: {fileID: 4253756726711388575, guid: 50d961e2009d1684484aca1458e787c4, type: 3}
       propertyPath: 'levelClues.Array.data[8]'
-      value: "\xA1Lo lograste!"
+      value: "¡Lo lograste! ¡Ya dominas la magia de los transportes!"
       objectReference: {fileID: 0}
     - target: {fileID: 6399875215519033137, guid: 50d961e2009d1684484aca1458e787c4, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2646,6 +2670,14 @@ PrefabInstance:
     - target: {fileID: 4085019496714238855, guid: 27782b03656fb9f42a26a433c611c891, type: 3}
       propertyPath: m_LocalPosition.y
       value: -4.5691
+      objectReference: {fileID: 0}
+    - target: {fileID: 8100652251067252612, guid: 27782b03656fb9f42a26a433c611c891, type: 3}
+      propertyPath: m_Offset.y
+      value: 0.031751299
+      objectReference: {fileID: 0}
+    - target: {fileID: 8100652251067252612, guid: 27782b03656fb9f42a26a433c611c891, type: 3}
+      propertyPath: m_Size.y
+      value: 1.063502599
       objectReference: {fileID: 0}
     - target: {fileID: 4085019496714238855, guid: 27782b03656fb9f42a26a433c611c891, type: 3}
       propertyPath: m_LocalPosition.z
@@ -5114,6 +5146,14 @@ PrefabInstance:
       propertyPath: m_LocalPosition.y
       value: -4.7186
       objectReference: {fileID: 0}
+    - target: {fileID: 8100652251067252612, guid: 27782b03656fb9f42a26a433c611c891, type: 3}
+      propertyPath: m_Offset.y
+      value: 0.041192298
+      objectReference: {fileID: 0}
+    - target: {fileID: 8100652251067252612, guid: 27782b03656fb9f42a26a433c611c891, type: 3}
+      propertyPath: m_Size.y
+      value: 1.082384596
+      objectReference: {fileID: 0}
     - target: {fileID: 4085019496714238855, guid: 27782b03656fb9f42a26a433c611c891, type: 3}
       propertyPath: m_LocalPosition.z
       value: 1
@@ -5365,6 +5405,14 @@ PrefabInstance:
       propertyPath: m_LocalPosition.y
       value: -2.2492
       objectReference: {fileID: 0}
+    - target: {fileID: 8100652251067252612, guid: 27782b03656fb9f42a26a433c611c891, type: 3}
+      propertyPath: m_Offset.y
+      value: -0.011855632
+      objectReference: {fileID: 0}
+    - target: {fileID: 8100652251067252612, guid: 27782b03656fb9f42a26a433c611c891, type: 3}
+      propertyPath: m_Size.y
+      value: 0.976288736
+      objectReference: {fileID: 0}
     - target: {fileID: 4085019496714238855, guid: 27782b03656fb9f42a26a433c611c891, type: 3}
       propertyPath: m_LocalPosition.z
       value: 1
@@ -5438,6 +5486,14 @@ PrefabInstance:
     - target: {fileID: 4085019496714238855, guid: 27782b03656fb9f42a26a433c611c891, type: 3}
       propertyPath: m_LocalPosition.y
       value: -2.2102
+      objectReference: {fileID: 0}
+    - target: {fileID: 8100652251067252612, guid: 27782b03656fb9f42a26a433c611c891, type: 3}
+      propertyPath: m_Offset.y
+      value: -0.008853091
+      objectReference: {fileID: 0}
+    - target: {fileID: 8100652251067252612, guid: 27782b03656fb9f42a26a433c611c891, type: 3}
+      propertyPath: m_Size.y
+      value: 0.982293819
       objectReference: {fileID: 0}
     - target: {fileID: 4085019496714238855, guid: 27782b03656fb9f42a26a433c611c891, type: 3}
       propertyPath: m_LocalPosition.z
@@ -5883,6 +5939,14 @@ PrefabInstance:
     - target: {fileID: 4085019496714238855, guid: 27782b03656fb9f42a26a433c611c891, type: 3}
       propertyPath: m_LocalPosition.y
       value: -2.738
+      objectReference: {fileID: 0}
+    - target: {fileID: 8100652251067252612, guid: 27782b03656fb9f42a26a433c611c891, type: 3}
+      propertyPath: m_Offset.y
+      value: -0.022724724
+      objectReference: {fileID: 0}
+    - target: {fileID: 8100652251067252612, guid: 27782b03656fb9f42a26a433c611c891, type: 3}
+      propertyPath: m_Size.y
+      value: 0.954550553
       objectReference: {fileID: 0}
     - target: {fileID: 4085019496714238855, guid: 27782b03656fb9f42a26a433c611c891, type: 3}
       propertyPath: m_LocalPosition.z
@@ -6710,7 +6774,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8448463622584745164, guid: c329f9efabeb44a4da2f2e9fe54497c5, type: 3}
       propertyPath: keepCurrentHeight
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 6773832462618919313, guid: c329f9efabeb44a4da2f2e9fe54497c5, type: 3}
