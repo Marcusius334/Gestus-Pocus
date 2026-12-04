@@ -162,6 +162,10 @@ public class MageAnimator : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         player = GetComponent<PlayerMovement>();
 
+        int level = LevelSheets.CurrentLevel(forceLevel);
+        if (level == 3)
+            spriteRenderer.sortingOrder += FormSortingOrderOffset;
+
         Texture2D sheet = ChooseSheet();
         if (sheet == null)
         {
@@ -241,8 +245,9 @@ public class MageAnimator : MonoBehaviour
         if (frames == null || frames.Length == 0) return false;
 
         EnsureFormRenderer();
+        int level = LevelSheets.CurrentLevel(forceLevel);
         formRenderer.sortingOrder = spriteRenderer.sortingOrder +
-            (animationNumber == TurtleAnimationNumber ? FormSortingOrderOffset : 0);
+            (animationNumber == TurtleAnimationNumber && level != 3 ? FormSortingOrderOffset : 0);
         activeForm = form;
         activeFormFrames = frames;
         formFrame = 0;

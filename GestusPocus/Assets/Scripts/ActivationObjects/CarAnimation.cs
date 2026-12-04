@@ -3,6 +3,7 @@ using UnityEngine;
 public class CarAnimation : MonoBehaviour, LinkedObject
 {
     public Vector3 endPosition;
+    public bool keepCurrentHeight;
 
     [Header("Managers")]
     public AudioManager audioManager;
@@ -11,6 +12,10 @@ public class CarAnimation : MonoBehaviour, LinkedObject
     public void ActivateSpell(){
         audioManager.PlayOne(audioManager.soundDoor);
         Debug.Log("Activated");
-        player.Animate(5, endPosition);
+        Vector3 destination = endPosition;
+        if (keepCurrentHeight)
+            destination.y = player.transform.position.y;
+
+        player.Animate(5, destination);
     }
 }

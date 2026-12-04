@@ -481,3 +481,4 @@ MonoBehaviour:
     m_Bits: 64
   maxShadowDistance: 30
   shadowYOffset: 0
+  showShadow: 1

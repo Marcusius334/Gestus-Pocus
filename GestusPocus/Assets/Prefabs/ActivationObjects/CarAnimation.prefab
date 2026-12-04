@@ -109,7 +109,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ee01393808f362c4da56aab199c49506, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CarAnimation
-  endPosition: {x: 5, y: 5, z: 0}
+  endPosition: {x: 15, y: 5, z: 0}
   audioManager: {fileID: 0}
   player: {fileID: 0}
 --- !u!1 &4589000230474675426

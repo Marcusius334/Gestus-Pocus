@@ -35,6 +35,7 @@ public class OwlAnimator : MonoBehaviour
     [SerializeField, Min(0.1f)] private float maxShadowDistance = 30f;
     [Tooltip("Moves the shadow up (+) or down (-) from the top of the ground, in world units.")]
     [SerializeField] private float shadowYOffset = 0f;
+    [SerializeField] private bool showShadow = true;
 
     // ------------------------------------------------------------------ Sheet layout
 
@@ -81,7 +82,7 @@ public class OwlAnimator : MonoBehaviour
         }
 
         BuildFrames(sheet);
-        CreateShadow();
+        if (showShadow) CreateShadow();
         ShowFrame(0);
     }
 

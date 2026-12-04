@@ -1,0 +1,509 @@
+fileFormatVersion: 2
+guid: 5eabe42215d92f74da16e8475e5564cc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3473670723194793505
+    second: Plataforma de piedra nevada con hiedra_0
+  - first:
+      213: -2041235694022953055
+    second: Plataforma de piedra nevada con hiedra_1
+  - first:
+      213: -3383350330182738910
+    second: Plataforma de piedra nevada con hiedra_2
+  - first:
+      213: -6623490875953922550
+    second: Plataforma de piedra nevada con hiedra_3
+  - first:
+      213: -6272641735580409582
+    second: Plataforma de piedra nevada con hiedra_4
+  - first:
+      213: -8610619470519281046
+    second: Plataforma de piedra nevada con hiedra_5
+  - first:
+      213: 4652572564689331002
+    second: Plataforma de piedra nevada con hiedra_6
+  - first:
+      213: 2180277074185945623
+    second: Plataforma de piedra nevada con hiedra_7
+  - first:
+      213: 8345738530219488699
+    second: Plataforma de piedra nevada con hiedra_8
+  - first:
+      213: -4156026127710799525
+    second: Plataforma de piedra nevada con hiedra_9
+  - first:
+      213: -7404582010390612992
+    second: Plataforma de piedra nevada con hiedra_10
+  - first:
+      213: 8262842030812818267
+    second: Plataforma de piedra nevada con hiedra_11
+  - first:
+      213: 2958203723084813536
+    second: Plataforma de piedra nevada con hiedra_12
+  - first:
+      213: -1664539065059381614
+    second: Plataforma de piedra nevada con hiedra_13
+  - first:
+      213: -5059062443630313251
+    second: Plataforma de piedra nevada con hiedra_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Plataforma de piedra nevada con hiedra_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 0
+        width: 2143
+        height: 686
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd1dc4da1ea0bcfc0800000000000000
+      internalID: -3473670723194793505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de piedra nevada con hiedra_1
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 661
+        width: 49
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a7f9e283f21ca3e0800000000000000
+      internalID: -2041235694022953055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de piedra nevada con hiedra_2
+      rect:
+        serializedVersion: 2
+        x: 1454
+        y: 647
+        width: 21
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22cd1caeccceb01d0800000000000000
+      internalID: -3383350330182738910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de piedra nevada con hiedra_3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 651
+        width: 40
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0eb9bd1422a414a0800000000000000
+      internalID: -6623490875953922550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de piedra nevada con hiedra_4
+      rect:
+        serializedVersion: 2
+        x: 1681
+        y: 673
+        width: 29
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 211a07b439913f8a0800000000000000
+      internalID: -6272641735580409582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de piedra nevada con hiedra_5
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 666
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6ad2ab663fe08880800000000000000
+      internalID: -8610619470519281046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de piedra nevada con hiedra_6
+      rect:
+        serializedVersion: 2
+        x: 1987
+        y: 660
+        width: 31
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a332902e812419040800000000000000
+      internalID: 4652572564689331002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de piedra nevada con hiedra_7
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 643
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71208c68276e14e10800000000000000
+      internalID: 2180277074185945623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de piedra nevada con hiedra_8
+      rect:
+        serializedVersion: 2
+        x: 1663
+        y: 642
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb5f502c9f402d370800000000000000
+      internalID: 8345738530219488699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de piedra nevada con hiedra_9
+      rect:
+        serializedVersion: 2
+        x: 1977
+        y: 659
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b593e84a144d256c0800000000000000
+      internalID: -4156026127710799525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de piedra nevada con hiedra_10
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 634
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0047b6884e3ad3990800000000000000
+      internalID: -7404582010390612992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de piedra nevada con hiedra_11
+      rect:
+        serializedVersion: 2
+        x: 1675
+        y: 635
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5be3c17c038ba270800000000000000
+      internalID: 8262842030812818267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de piedra nevada con hiedra_12
+      rect:
+        serializedVersion: 2
+        x: 1247
+        y: 564
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e455b7ec96ad0920800000000000000
+      internalID: 2958203723084813536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de piedra nevada con hiedra_13
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 55
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29eef581a8e56e8e0800000000000000
+      internalID: -1664539065059381614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Plataforma de piedra nevada con hiedra_14
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 16
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd045e6f2899ac9b0800000000000000
+      internalID: -5059062443630313251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Plataforma de piedra nevada con hiedra_0: -3473670723194793505
+      Plataforma de piedra nevada con hiedra_1: -2041235694022953055
+      Plataforma de piedra nevada con hiedra_10: -7404582010390612992
+      Plataforma de piedra nevada con hiedra_11: 8262842030812818267
+      Plataforma de piedra nevada con hiedra_12: 2958203723084813536
+      Plataforma de piedra nevada con hiedra_13: -1664539065059381614
+      Plataforma de piedra nevada con hiedra_14: -5059062443630313251
+      Plataforma de piedra nevada con hiedra_2: -3383350330182738910
+      Plataforma de piedra nevada con hiedra_3: -6623490875953922550
+      Plataforma de piedra nevada con hiedra_4: -6272641735580409582
+      Plataforma de piedra nevada con hiedra_5: -8610619470519281046
+      Plataforma de piedra nevada con hiedra_6: 4652572564689331002
+      Plataforma de piedra nevada con hiedra_7: 2180277074185945623
+      Plataforma de piedra nevada con hiedra_8: 8345738530219488699
+      Plataforma de piedra nevada con hiedra_9: -4156026127710799525
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

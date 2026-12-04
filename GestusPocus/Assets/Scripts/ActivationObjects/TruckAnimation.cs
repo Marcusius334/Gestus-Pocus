@@ -4,6 +4,7 @@ using System.Collections;
 public class TruckAnimation : MonoBehaviour, LinkedObject
 {
     public Vector3 endPosition;
+    public bool keepCurrentHeight;
 
     [Header("Managers")]
     public AudioManager audioManager;
@@ -12,7 +13,11 @@ public class TruckAnimation : MonoBehaviour, LinkedObject
     public void ActivateSpell(){
         audioManager.PlayOne(audioManager.soundDoor);
         Debug.Log("Activated");
-        player.Animate(6, endPosition);
+        Vector3 destination = endPosition;
+        if (keepCurrentHeight)
+            destination.y = player.transform.position.y;
+
+        player.Animate(6, destination);
         StartCoroutine(DestroyWall());
     }
 
