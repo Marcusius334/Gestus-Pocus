@@ -43,10 +43,10 @@ public static class GameManager
                 return "Summer";
             
             case 3:
-                return "Autumn";
+                return "Winter";
 
             case 4:
-                return "Winter";
+                return "Autumn";
 
             default:
                 Debug.Log("Unknown level");
@@ -63,10 +63,10 @@ public static class GameManager
                 return "Summer";
 
             case 3:
-                return "Autumn";
+                return "Winter";
 
             case 4:
-                return "Winter";
+                return "Autumn";
 
             default:
                 Debug.LogError($"Unknown gameplay level: {actualLevel}");
